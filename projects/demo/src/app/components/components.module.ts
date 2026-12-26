@@ -2,7 +2,6 @@ import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 
 import {
-  BulmaCarouselModule,
   BulmaMenuModule,
   BulmaNavbarModule,
   BulmaDropdownModule,
@@ -11,6 +10,8 @@ import {
   BulmaMessageModule,
   BulmaComponentsModule
 } from '../../../../components/src/public-api';
+// The carousel is not part of the package's public API yet.
+import { BulmaCarouselModule } from '../../../../components/src/lib/carousel';
 
 import { ComponentsRoutingModule } from './components-routing.module';
 import { OverviewComponent } from './overview/overview.component';
