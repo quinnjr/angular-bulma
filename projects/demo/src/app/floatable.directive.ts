@@ -9,6 +9,7 @@ import {
 } from '@angular/core';
 
 @Directive({
+  standalone: false,
   selector: '[appFloatable]'
 })
 export class FloatableDirective implements OnInit {

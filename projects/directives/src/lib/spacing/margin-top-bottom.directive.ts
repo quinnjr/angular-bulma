@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-my-0]'
 })
 export class BulmaMy0Directive implements OnChanges, OnInit {
@@ -43,6 +44,7 @@ export class BulmaMy0Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-my-1]'
 })
 export class BulmaMy1Directive implements OnChanges, OnInit {
@@ -84,6 +86,7 @@ export class BulmaMy1Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-my-2]'
 })
 export class BulmaMy2Directive implements OnChanges, OnInit {
@@ -125,6 +128,7 @@ export class BulmaMy2Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-my-3]'
 })
 export class BulmaMy3Directive implements OnChanges, OnInit {
@@ -166,6 +170,7 @@ export class BulmaMy3Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-my-4]'
 })
 export class BulmaMy4Directive implements OnChanges, OnInit {
@@ -207,6 +212,7 @@ export class BulmaMy4Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-my-5]'
 })
 export class BulmaMy5Directive implements OnChanges, OnInit {
@@ -248,6 +254,7 @@ export class BulmaMy5Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-my-6]'
 })
 export class BulmaMy6Directive implements OnChanges, OnInit {

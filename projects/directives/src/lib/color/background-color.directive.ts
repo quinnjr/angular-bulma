@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-white]'
 })
 export class BulmaHasBackgroundWhiteDirective implements OnChanges, OnInit {
@@ -45,6 +46,7 @@ export class BulmaHasBackgroundWhiteDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-black]'
 })
 export class BulmaHasBackgroundBlackDirective implements OnChanges, OnInit {
@@ -88,6 +90,7 @@ export class BulmaHasBackgroundBlackDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-light]'
 })
 export class BulmaHasBackgroundLightDirective implements OnChanges, OnInit {
@@ -131,6 +134,7 @@ export class BulmaHasBackgroundLightDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-dark]'
 })
 export class BulmaHasBackgroundDarkDirective implements OnChanges, OnInit {
@@ -174,6 +178,7 @@ export class BulmaHasBackgroundDarkDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-primary]'
 })
 export class BulmaHasBackgroundPrimaryDirective implements OnChanges, OnInit {
@@ -217,6 +222,7 @@ export class BulmaHasBackgroundPrimaryDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-link]'
 })
 export class BulmaHasBackgroundLinkDirective implements OnChanges, OnInit {
@@ -260,6 +266,7 @@ export class BulmaHasBackgroundLinkDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-info]'
 })
 export class BulmaHasBackgroundInfoDirective implements OnChanges, OnInit {
@@ -303,6 +310,7 @@ export class BulmaHasBackgroundInfoDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-success]'
 })
 export class BulmaHasBackgroundSuccessDirective implements OnChanges, OnInit {
@@ -346,6 +354,7 @@ export class BulmaHasBackgroundSuccessDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-warning]'
 })
 export class BulmaHasBackgroundWarningDirective implements OnChanges, OnInit {
@@ -389,6 +398,7 @@ export class BulmaHasBackgroundWarningDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-danger]'
 })
 export class BulmaHasBackgroundDangerDirective implements OnChanges, OnInit {
@@ -432,6 +442,7 @@ export class BulmaHasBackgroundDangerDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-black-bis]'
 })
 export class BulmaHasBackgroundBlackBisDirective implements OnChanges, OnInit {
@@ -479,6 +490,7 @@ export class BulmaHasBackgroundBlackBisDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-black-ter]'
 })
 export class BulmaHasBackgroundBlackTerDirective implements OnChanges, OnInit {
@@ -526,6 +538,7 @@ export class BulmaHasBackgroundBlackTerDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-grey-darker]'
 })
 export class BulmaHasBackgroundGreyDarkerDirective
@@ -575,6 +588,7 @@ export class BulmaHasBackgroundGreyDarkerDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-grey-dark]'
 })
 export class BulmaHasBackgroundGreyDarkDirective implements OnChanges, OnInit {
@@ -622,6 +636,7 @@ export class BulmaHasBackgroundGreyDarkDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-grey]'
 })
 export class BulmaHasBackgroundGreyDirective implements OnChanges, OnInit {
@@ -665,6 +680,7 @@ export class BulmaHasBackgroundGreyDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-grey-light]'
 })
 export class BulmaHasBackgroundGreyLightDirective implements OnChanges, OnInit {
@@ -712,6 +728,7 @@ export class BulmaHasBackgroundGreyLightDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-grey-lighter]'
 })
 export class BulmaHasBackgroundGreyLighterDirective
@@ -764,6 +781,7 @@ export class BulmaHasBackgroundGreyLighterDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-white-ter]'
 })
 export class BulmaHasBackgroundWhiteTerDirective implements OnChanges, OnInit {
@@ -811,6 +829,7 @@ export class BulmaHasBackgroundWhiteTerDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-white-bis]'
 })
 export class BulmaHasBackgroundWhiteBisDirective implements OnChanges, OnInit {
@@ -858,6 +877,7 @@ export class BulmaHasBackgroundWhiteBisDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-primary-light]'
 })
 export class BulmaHasBackgroundPrimaryLightDirective
@@ -910,6 +930,7 @@ export class BulmaHasBackgroundPrimaryLightDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-link-light]'
 })
 export class BulmaHasBackgroundLinkLightDirective implements OnChanges, OnInit {
@@ -957,6 +978,7 @@ export class BulmaHasBackgroundLinkLightDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-info-light]'
 })
 export class BulmaHasBackgroundInfoLightDirective implements OnChanges, OnInit {
@@ -1004,6 +1026,7 @@ export class BulmaHasBackgroundInfoLightDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-success-light]'
 })
 export class BulmaHasBackgroundSuccessLightDirective
@@ -1056,6 +1079,7 @@ export class BulmaHasBackgroundSuccessLightDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-warning-light]'
 })
 export class BulmaHasBackgroundWarningLightDirective
@@ -1108,6 +1132,7 @@ export class BulmaHasBackgroundWarningLightDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-danger-light]'
 })
 export class BulmaHasBackgroundDangerLightDirective
@@ -1160,6 +1185,7 @@ export class BulmaHasBackgroundDangerLightDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-primary-dark]'
 })
 export class BulmaHasBackgroundPrimaryDarkDirective
@@ -1212,6 +1238,7 @@ export class BulmaHasBackgroundPrimaryDarkDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-link-dark]'
 })
 export class BulmaHasBackgroundLinkDarkDirective implements OnChanges, OnInit {
@@ -1259,6 +1286,7 @@ export class BulmaHasBackgroundLinkDarkDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-info-dark]'
 })
 export class BulmaHasBackgroundInfoDarkDirective implements OnChanges, OnInit {
@@ -1306,6 +1334,7 @@ export class BulmaHasBackgroundInfoDarkDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-success-dark]'
 })
 export class BulmaHasBackgroundSuccessDarkDirective
@@ -1358,6 +1387,7 @@ export class BulmaHasBackgroundSuccessDarkDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-warning-dark]'
 })
 export class BulmaHasBackgroundWarningDarkDirective
@@ -1410,6 +1440,7 @@ export class BulmaHasBackgroundWarningDarkDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-background-danger-dark]'
 })
 export class BulmaHasBackgroundDangerDarkDirective

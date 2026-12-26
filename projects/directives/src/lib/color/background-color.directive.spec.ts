@@ -40,6 +40,7 @@ import { By } from '@angular/platform-browser';
 describe('BackgroundColor Directives', () => {
   describe('BulmaHasBackgroundWhiteDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-white id="test1"></div>
         <div [bu-has-background-white]="true" id="test2"></div>
@@ -97,6 +98,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundBlackDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-black id="test1"></div>
         <div [bu-has-background-black]="true" id="test2"></div>
@@ -154,6 +156,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundLightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-light id="test1"></div>
         <div [bu-has-background-light]="true" id="test2"></div>
@@ -211,6 +214,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundDarkDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-dark id="test1"></div>
         <div [bu-has-background-dark]="true" id="test2"></div>
@@ -268,6 +272,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundPrimaryDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-primary id="test1"></div>
         <div [bu-has-background-primary]="true" id="test2"></div>
@@ -325,6 +330,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundLinkDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-link id="test1"></div>
         <div [bu-has-background-link]="true" id="test2"></div>
@@ -382,6 +388,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundInfoDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-info id="test1"></div>
         <div [bu-has-background-info]="true" id="test2"></div>
@@ -439,6 +446,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundSuccessDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-success id="test1"></div>
         <div [bu-has-background-success]="true" id="test2"></div>
@@ -496,6 +504,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundWarningDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-warning id="test1"></div>
         <div [bu-has-background-warning]="true" id="test2"></div>
@@ -553,6 +562,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundDangerDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-danger id="test1"></div>
         <div [bu-has-background-danger]="true" id="test2"></div>
@@ -610,6 +620,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundBlackBisDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-black-bis id="test1"></div>
         <div [bu-has-background-black-bis]="true" id="test2"></div>
@@ -667,6 +678,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundBlackTerDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-black-ter id="test1"></div>
         <div [bu-has-background-black-ter]="true" id="test2"></div>
@@ -724,6 +736,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundGreyDarkerDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-grey-darker id="test1"></div>
         <div [bu-has-background-grey-darker]="true" id="test2"></div>
@@ -791,6 +804,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundGreyDarkDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-grey-dark id="test1"></div>
         <div [bu-has-background-grey-dark]="true" id="test2"></div>
@@ -848,6 +862,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundGreyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-grey id="test1"></div>
         <div [bu-has-background-grey]="true" id="test2"></div>
@@ -905,6 +920,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundGreyLightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-grey-light id="test1"></div>
         <div [bu-has-background-grey-light]="true" id="test2"></div>
@@ -968,6 +984,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundGreyLighterDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-grey-lighter id="test1"></div>
         <div [bu-has-background-grey-lighter]="true" id="test2"></div>
@@ -1035,6 +1052,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundWhiteTerDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-white-ter id="test1"></div>
         <div [bu-has-background-white-ter]="true" id="test2"></div>
@@ -1092,6 +1110,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundWhiteBisDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-white-bis id="test1"></div>
         <div [bu-has-background-white-bis]="true" id="test2"></div>
@@ -1149,6 +1168,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundPrimaryLightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-primary-light id="test1"></div>
         <div [bu-has-background-primary-light]="true" id="test2"></div>
@@ -1216,6 +1236,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundLinkLightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-link-light id="test1"></div>
         <div [bu-has-background-link-light]="true" id="test2"></div>
@@ -1279,6 +1300,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundInfoLightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-info-light id="test1"></div>
         <div [bu-has-background-info-light]="true" id="test2"></div>
@@ -1342,6 +1364,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundSuccessLightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-success-light id="test1"></div>
         <div [bu-has-background-success-light]="true" id="test2"></div>
@@ -1409,6 +1432,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundWarningLightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-warning-light id="test1"></div>
         <div [bu-has-background-warning-light]="true" id="test2"></div>
@@ -1476,6 +1500,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundDangerLightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-danger-light id="test1"></div>
         <div [bu-has-background-danger-light]="true" id="test2"></div>
@@ -1543,6 +1568,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundPrimaryDarkDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-primary-dark id="test1"></div>
         <div [bu-has-background-primary-dark]="true" id="test2"></div>
@@ -1610,6 +1636,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundLinkDarkDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-link-dark id="test1"></div>
         <div [bu-has-background-link-dark]="true" id="test2"></div>
@@ -1667,6 +1694,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundInfoDarkDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-info-dark id="test1"></div>
         <div [bu-has-background-info-dark]="true" id="test2"></div>
@@ -1724,6 +1752,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundSuccessDarkDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-success-dark id="test1"></div>
         <div [bu-has-background-success-dark]="true" id="test2"></div>
@@ -1791,6 +1820,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundWarningDarkDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-warning-dark id="test1"></div>
         <div [bu-has-background-warning-dark]="true" id="test2"></div>
@@ -1858,6 +1888,7 @@ describe('BackgroundColor Directives', () => {
 
   describe('BulmaHasBackgroundDangerDarkDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-background-danger-dark id="test1"></div>
         <div [bu-has-background-danger-dark]="true" id="test2"></div>

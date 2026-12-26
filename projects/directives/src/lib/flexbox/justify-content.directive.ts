@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-justify-content-flex-start]'
 })
 export class BulmaIsJustifyContentFlexStartDirective
@@ -54,6 +55,7 @@ export class BulmaIsJustifyContentFlexStartDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-justify-content-flex-end]'
 })
 export class BulmaIsJustifyContentFlexEndDirective
@@ -107,6 +109,7 @@ export class BulmaIsJustifyContentFlexEndDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-justify-content-center]'
 })
 export class BulmaIsJustifyContentCenterDirective implements OnChanges, OnInit {
@@ -154,6 +157,7 @@ export class BulmaIsJustifyContentCenterDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-justify-content-space-between]'
 })
 export class BulmaIsJustifyContentSpaceBetweenDirective
@@ -206,6 +210,7 @@ export class BulmaIsJustifyContentSpaceBetweenDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-justify-content-space-around]'
 })
 export class BulmaIsJustifyContentSpaceAroundDirective
@@ -258,6 +263,7 @@ export class BulmaIsJustifyContentSpaceAroundDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-justify-content-space-evenly]'
 })
 export class BulmaIsJustifyContentSpaceEvenlyDirective
@@ -310,6 +316,7 @@ export class BulmaIsJustifyContentSpaceEvenlyDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-justify-content-start]'
 })
 export class BulmaIsJustifyContentStartDirective implements OnChanges, OnInit {
@@ -357,6 +364,7 @@ export class BulmaIsJustifyContentStartDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-justify-content-end]'
 })
 export class BulmaIsJustifyContentEndDirective implements OnChanges, OnInit {
@@ -400,6 +408,7 @@ export class BulmaIsJustifyContentEndDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-justify-content-left]'
 })
 export class BulmaIsJustifyContentLeftDirective implements OnChanges, OnInit {
@@ -443,6 +452,7 @@ export class BulmaIsJustifyContentLeftDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-justify-content-right]'
 })
 export class BulmaIsJustifyContentRightDirective implements OnChanges, OnInit {

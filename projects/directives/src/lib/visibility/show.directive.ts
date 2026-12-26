@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-block]'
 })
 export class BulmaIsBlockDirective implements OnChanges, OnInit {
@@ -43,6 +44,7 @@ export class BulmaIsBlockDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex]'
 })
 export class BulmaIsFlexDirective implements OnChanges, OnInit {
@@ -84,6 +86,7 @@ export class BulmaIsFlexDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline]'
 })
 export class BulmaIsInlineDirective implements OnChanges, OnInit {
@@ -125,6 +128,7 @@ export class BulmaIsInlineDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-block]'
 })
 export class BulmaIsInlineBlockDirective implements OnChanges, OnInit {
@@ -168,6 +172,7 @@ export class BulmaIsInlineBlockDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-flex]'
 })
 export class BulmaIsInlineFlexDirective implements OnChanges, OnInit {

@@ -9,6 +9,7 @@ import {
 } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'bu-navbar',
   template: `
     <nav

@@ -40,6 +40,7 @@ import { By } from '@angular/platform-browser';
 describe('TextColor Directives', () => {
   describe('BulmaHasTextWhiteDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-white id="test1"></div>
         <div [bu-has-text-white]="true" id="test2"></div>
@@ -97,6 +98,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextBlackDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-black id="test1"></div>
         <div [bu-has-text-black]="true" id="test2"></div>
@@ -154,6 +156,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextLightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-light id="test1"></div>
         <div [bu-has-text-light]="true" id="test2"></div>
@@ -211,6 +214,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextDarkDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-dark id="test1"></div>
         <div [bu-has-text-dark]="true" id="test2"></div>
@@ -268,6 +272,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextPrimaryDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-primary id="test1"></div>
         <div [bu-has-text-primary]="true" id="test2"></div>
@@ -325,6 +330,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextLinkDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-link id="test1"></div>
         <div [bu-has-text-link]="true" id="test2"></div>
@@ -382,6 +388,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextInfoDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-info id="test1"></div>
         <div [bu-has-text-info]="true" id="test2"></div>
@@ -439,6 +446,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextSuccessDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-success id="test1"></div>
         <div [bu-has-text-success]="true" id="test2"></div>
@@ -496,6 +504,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextWarningDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-warning id="test1"></div>
         <div [bu-has-text-warning]="true" id="test2"></div>
@@ -553,6 +562,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextDangerDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-danger id="test1"></div>
         <div [bu-has-text-danger]="true" id="test2"></div>
@@ -610,6 +620,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextBlackBisDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-black-bis id="test1"></div>
         <div [bu-has-text-black-bis]="true" id="test2"></div>
@@ -667,6 +678,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextBlackTerDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-black-ter id="test1"></div>
         <div [bu-has-text-black-ter]="true" id="test2"></div>
@@ -724,6 +736,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextGreyDarkerDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-grey-darker id="test1"></div>
         <div [bu-has-text-grey-darker]="true" id="test2"></div>
@@ -781,6 +794,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextGreyDarkDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-grey-dark id="test1"></div>
         <div [bu-has-text-grey-dark]="true" id="test2"></div>
@@ -838,6 +852,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextGreyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-grey id="test1"></div>
         <div [bu-has-text-grey]="true" id="test2"></div>
@@ -895,6 +910,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextGreyLightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-grey-light id="test1"></div>
         <div [bu-has-text-grey-light]="true" id="test2"></div>
@@ -952,6 +968,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextGreyLighterDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-grey-lighter id="test1"></div>
         <div [bu-has-text-grey-lighter]="true" id="test2"></div>
@@ -1009,6 +1026,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextWhiteTerDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-white-ter id="test1"></div>
         <div [bu-has-text-white-ter]="true" id="test2"></div>
@@ -1066,6 +1084,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextWhiteBisDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-white-bis id="test1"></div>
         <div [bu-has-text-white-bis]="true" id="test2"></div>
@@ -1123,6 +1142,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextPrimaryLightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-primary-light id="test1"></div>
         <div [bu-has-text-primary-light]="true" id="test2"></div>
@@ -1180,6 +1200,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextLinkLightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-link-light id="test1"></div>
         <div [bu-has-text-link-light]="true" id="test2"></div>
@@ -1237,6 +1258,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextInfoLightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-info-light id="test1"></div>
         <div [bu-has-text-info-light]="true" id="test2"></div>
@@ -1294,6 +1316,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextSuccessLightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-success-light id="test1"></div>
         <div [bu-has-text-success-light]="true" id="test2"></div>
@@ -1351,6 +1374,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextWarningLightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-warning-light id="test1"></div>
         <div [bu-has-text-warning-light]="true" id="test2"></div>
@@ -1408,6 +1432,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextDangerLightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-danger-light id="test1"></div>
         <div [bu-has-text-danger-light]="true" id="test2"></div>
@@ -1465,6 +1490,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextPrimaryDarkDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-primary-dark id="test1"></div>
         <div [bu-has-text-primary-dark]="true" id="test2"></div>
@@ -1522,6 +1548,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextLinkDarkDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-link-dark id="test1"></div>
         <div [bu-has-text-link-dark]="true" id="test2"></div>
@@ -1579,6 +1606,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextInfoDarkDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-info-dark id="test1"></div>
         <div [bu-has-text-info-dark]="true" id="test2"></div>
@@ -1636,6 +1664,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextSuccessDarkDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-success-dark id="test1"></div>
         <div [bu-has-text-success-dark]="true" id="test2"></div>
@@ -1693,6 +1722,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextWarningDarkDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-warning-dark id="test1"></div>
         <div [bu-has-text-warning-dark]="true" id="test2"></div>
@@ -1750,6 +1780,7 @@ describe('TextColor Directives', () => {
 
   describe('BulmaHasTextDangerDarkDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-danger-dark id="test1"></div>
         <div [bu-has-text-danger-dark]="true" id="test2"></div>

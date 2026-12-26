@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-hidden-mobile]'
 })
 export class BulmaIsHiddenMobileDirective implements OnChanges, OnInit {
@@ -45,6 +46,7 @@ export class BulmaIsHiddenMobileDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-hidden-tablet-only]'
 })
 export class BulmaIsHiddenTabletOnlyDirective implements OnChanges, OnInit {
@@ -88,6 +90,7 @@ export class BulmaIsHiddenTabletOnlyDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-hidden-desktop-only]'
 })
 export class BulmaIsHiddenDesktopOnlyDirective implements OnChanges, OnInit {
@@ -131,6 +134,7 @@ export class BulmaIsHiddenDesktopOnlyDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-hidden-widescreen-only]'
 })
 export class BulmaIsHiddenWidescreenOnlyDirective implements OnChanges, OnInit {
@@ -178,6 +182,7 @@ export class BulmaIsHiddenWidescreenOnlyDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-hidden-touch]'
 })
 export class BulmaIsHiddenTouchDirective implements OnChanges, OnInit {
@@ -221,6 +226,7 @@ export class BulmaIsHiddenTouchDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-hidden-tablet]'
 })
 export class BulmaIsHiddenTabletDirective implements OnChanges, OnInit {
@@ -264,6 +270,7 @@ export class BulmaIsHiddenTabletDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-hidden-desktop]'
 })
 export class BulmaIsHiddenDesktopDirective implements OnChanges, OnInit {
@@ -307,6 +314,7 @@ export class BulmaIsHiddenDesktopDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-hidden-widescreen]'
 })
 export class BulmaIsHiddenWidescreenDirective implements OnChanges, OnInit {
@@ -350,6 +358,7 @@ export class BulmaIsHiddenWidescreenDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-hidden-fullhd]'
 })
 export class BulmaIsHiddenFullhdDirective implements OnChanges, OnInit {

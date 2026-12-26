@@ -14,6 +14,7 @@ import { By } from '@angular/platform-browser';
 describe('TextWeight Directives', () => {
   describe('BulmaHasTextWeightLightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-weight-light id="test1"></div>
         <div [bu-has-text-weight-light]="true" id="test2"></div>
@@ -71,6 +72,7 @@ describe('TextWeight Directives', () => {
 
   describe('BulmaHasTextWeightNormalDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-weight-normal id="test1"></div>
         <div [bu-has-text-weight-normal]="true" id="test2"></div>
@@ -128,6 +130,7 @@ describe('TextWeight Directives', () => {
 
   describe('BulmaHasTextWeightMediumDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-weight-medium id="test1"></div>
         <div [bu-has-text-weight-medium]="true" id="test2"></div>
@@ -185,6 +188,7 @@ describe('TextWeight Directives', () => {
 
   describe('BulmaHasTextWeightSemiboldDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-weight-semibold id="test1"></div>
         <div [bu-has-text-weight-semibold]="true" id="test2"></div>
@@ -242,6 +246,7 @@ describe('TextWeight Directives', () => {
 
   describe('BulmaHasTextWeightBoldDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-weight-bold id="test1"></div>
         <div [bu-has-text-weight-bold]="true" id="test2"></div>

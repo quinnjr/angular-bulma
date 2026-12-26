@@ -7,6 +7,7 @@ import {
 } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'bu-breadcrumb',
   template: `
     <ng-template #breadcrumb>

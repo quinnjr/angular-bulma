@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-direction-row]'
 })
 export class BulmaIsFlexDirectionRowDirective implements OnChanges, OnInit {
@@ -45,6 +46,7 @@ export class BulmaIsFlexDirectionRowDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-direction-row-reverse]'
 })
 export class BulmaIsFlexDirectionRowReverseDirective
@@ -97,6 +99,7 @@ export class BulmaIsFlexDirectionRowReverseDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-direction-column]'
 })
 export class BulmaIsFlexDirectionColumnDirective implements OnChanges, OnInit {
@@ -144,6 +147,7 @@ export class BulmaIsFlexDirectionColumnDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-direction-column-reverse]'
 })
 export class BulmaIsFlexDirectionColumnReverseDirective

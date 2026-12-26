@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-clearfix]'
 })
 export class BulmaIsClearfixDirective implements OnChanges, OnInit {
@@ -43,6 +44,7 @@ export class BulmaIsClearfixDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-pulled-left]'
 })
 export class BulmaIsPulledLeftDirective implements OnChanges, OnInit {
@@ -84,6 +86,7 @@ export class BulmaIsPulledLeftDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-pulled-right]'
 })
 export class BulmaIsPulledRightDirective implements OnChanges, OnInit {
@@ -127,6 +130,7 @@ export class BulmaIsPulledRightDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-overlay]'
 })
 export class BulmaIsOverlayDirective implements OnChanges, OnInit {
@@ -168,6 +172,7 @@ export class BulmaIsOverlayDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-clipped]'
 })
 export class BulmaIsClippedDirective implements OnChanges, OnInit {
@@ -209,6 +214,7 @@ export class BulmaIsClippedDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-radiusless]'
 })
 export class BulmaIsRadiuslessDirective implements OnChanges, OnInit {
@@ -250,6 +256,7 @@ export class BulmaIsRadiuslessDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-shadowless]'
 })
 export class BulmaIsShadowlessDirective implements OnChanges, OnInit {
@@ -291,6 +298,7 @@ export class BulmaIsShadowlessDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-unselectable]'
 })
 export class BulmaIsUnselectableDirective implements OnChanges, OnInit {
@@ -334,6 +342,7 @@ export class BulmaIsUnselectableDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-clickable]'
 })
 export class BulmaIsClickableDirective implements OnChanges, OnInit {
@@ -375,6 +384,7 @@ export class BulmaIsClickableDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-relative]'
 })
 export class BulmaIsRelativeDirective implements OnChanges, OnInit {

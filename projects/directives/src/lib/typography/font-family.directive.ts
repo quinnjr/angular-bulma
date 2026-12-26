@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-family-sans-serif]'
 })
 export class BulmaIsFamilySansSerifDirective implements OnChanges, OnInit {
@@ -45,6 +46,7 @@ export class BulmaIsFamilySansSerifDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-family-monospace]'
 })
 export class BulmaIsFamilyMonospaceDirective implements OnChanges, OnInit {
@@ -88,6 +90,7 @@ export class BulmaIsFamilyMonospaceDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-family-primary]'
 })
 export class BulmaIsFamilyPrimaryDirective implements OnChanges, OnInit {
@@ -131,6 +134,7 @@ export class BulmaIsFamilyPrimaryDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-family-secondary]'
 })
 export class BulmaIsFamilySecondaryDirective implements OnChanges, OnInit {
@@ -174,6 +178,7 @@ export class BulmaIsFamilySecondaryDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-family-code]'
 })
 export class BulmaIsFamilyCodeDirective implements OnChanges, OnInit {

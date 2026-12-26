@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-primary]'
 })
 export class BulmaIsPrimaryDirective implements OnChanges, OnInit {
@@ -43,6 +44,7 @@ export class BulmaIsPrimaryDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-info]'
 })
 export class BulmaIsInfoDirective implements OnChanges, OnInit {
@@ -84,6 +86,7 @@ export class BulmaIsInfoDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-link]'
 })
 export class BulmaIsLinkDirective implements OnChanges, OnInit {
@@ -125,6 +128,7 @@ export class BulmaIsLinkDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-success]'
 })
 export class BulmaIsSuccessDirective implements OnChanges, OnInit {
@@ -166,6 +170,7 @@ export class BulmaIsSuccessDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-warning]'
 })
 export class BulmaIsWarningDirective implements OnChanges, OnInit {
@@ -207,6 +212,7 @@ export class BulmaIsWarningDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-danger]'
 })
 export class BulmaIsDangerDirective implements OnChanges, OnInit {
@@ -248,6 +254,7 @@ export class BulmaIsDangerDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-black]'
 })
 export class BulmaIsBlackDirective implements OnChanges, OnInit {
@@ -289,6 +296,7 @@ export class BulmaIsBlackDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-dark]'
 })
 export class BulmaIsDarkDirective implements OnChanges, OnInit {
@@ -330,6 +338,7 @@ export class BulmaIsDarkDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-light]'
 })
 export class BulmaIsLightDirective implements OnChanges, OnInit {
@@ -371,6 +380,7 @@ export class BulmaIsLightDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-white]'
 })
 export class BulmaIsWhiteDirective implements OnChanges, OnInit {

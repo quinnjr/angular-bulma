@@ -12,6 +12,7 @@ import { By } from '@angular/platform-browser';
 describe('Other Directives', () => {
   describe('BulmaIsInvisibleDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-invisible id="test1"></div>
         <div [bu-is-invisible]="true" id="test2"></div>
@@ -69,6 +70,7 @@ describe('Other Directives', () => {
 
   describe('BulmaIsHiddenDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-hidden id="test1"></div>
         <div [bu-is-hidden]="true" id="test2"></div>
@@ -126,6 +128,7 @@ describe('Other Directives', () => {
 
   describe('BulmaIsSrOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-sr-only id="test1"></div>
         <div [bu-is-sr-only]="true" id="test2"></div>

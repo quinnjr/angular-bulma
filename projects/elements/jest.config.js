@@ -17,7 +17,6 @@ module.exports = {
     '^.+\\.(ts|html|js|json|mjs)$': 'jest-preset-angular'
   },
   resolver: resolve(__dirname, '../../node_modules/jest-preset-angular/build/resolvers/ng-jest-resolver.js'),
-  setupFilesAfterEnv: [resolve(__dirname, '../../setup-jest.ts')],
   transformIgnorePatterns: [
     'node_modules/(?!.*\\.mjs$)'
   ],

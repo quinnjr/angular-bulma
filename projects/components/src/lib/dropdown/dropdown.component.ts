@@ -6,6 +6,7 @@ import {
 } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'bu-dropdown',
   template: `
     <div

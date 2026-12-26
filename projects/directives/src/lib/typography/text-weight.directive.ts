@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-weight-light]'
 })
 export class BulmaHasTextWeightLightDirective implements OnChanges, OnInit {
@@ -45,6 +46,7 @@ export class BulmaHasTextWeightLightDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-weight-normal]'
 })
 export class BulmaHasTextWeightNormalDirective implements OnChanges, OnInit {
@@ -88,6 +90,7 @@ export class BulmaHasTextWeightNormalDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-weight-medium]'
 })
 export class BulmaHasTextWeightMediumDirective implements OnChanges, OnInit {
@@ -131,6 +134,7 @@ export class BulmaHasTextWeightMediumDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-weight-semibold]'
 })
 export class BulmaHasTextWeightSemiboldDirective implements OnChanges, OnInit {
@@ -178,6 +182,7 @@ export class BulmaHasTextWeightSemiboldDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-weight-bold]'
 })
 export class BulmaHasTextWeightBoldDirective implements OnChanges, OnInit {

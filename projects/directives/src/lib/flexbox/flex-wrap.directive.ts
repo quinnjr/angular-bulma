@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-nowrap]'
 })
 export class BulmaIsFlexNowrapDirective implements OnChanges, OnInit {
@@ -43,6 +44,7 @@ export class BulmaIsFlexNowrapDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-wrap-wrap]'
 })
 export class BulmaIsFlexWrapWrapDirective implements OnChanges, OnInit {
@@ -86,6 +88,7 @@ export class BulmaIsFlexWrapWrapDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-wrap-wrap-reverse]'
 })
 export class BulmaIsFlexWrapWrapReverseDirective implements OnChanges, OnInit {

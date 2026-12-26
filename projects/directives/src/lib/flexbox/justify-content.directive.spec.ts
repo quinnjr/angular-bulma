@@ -19,6 +19,7 @@ import { By } from '@angular/platform-browser';
 describe('JustifyContent Directives', () => {
   describe('BulmaIsJustifyContentFlexStartDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-justify-content-flex-start id="test1"></div>
         <div [bu-is-justify-content-flex-start]="true" id="test2"></div>
@@ -89,6 +90,7 @@ describe('JustifyContent Directives', () => {
 
   describe('BulmaIsJustifyContentFlexEndDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-justify-content-flex-end id="test1"></div>
         <div [bu-is-justify-content-flex-end]="true" id="test2"></div>
@@ -156,6 +158,7 @@ describe('JustifyContent Directives', () => {
 
   describe('BulmaIsJustifyContentCenterDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-justify-content-center id="test1"></div>
         <div [bu-is-justify-content-center]="true" id="test2"></div>
@@ -219,6 +222,7 @@ describe('JustifyContent Directives', () => {
 
   describe('BulmaIsJustifyContentSpaceBetweenDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-justify-content-space-between id="test1"></div>
         <div [bu-is-justify-content-space-between]="true" id="test2"></div>
@@ -295,6 +299,7 @@ describe('JustifyContent Directives', () => {
 
   describe('BulmaIsJustifyContentSpaceAroundDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-justify-content-space-around id="test1"></div>
         <div [bu-is-justify-content-space-around]="true" id="test2"></div>
@@ -371,6 +376,7 @@ describe('JustifyContent Directives', () => {
 
   describe('BulmaIsJustifyContentSpaceEvenlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-justify-content-space-evenly id="test1"></div>
         <div [bu-is-justify-content-space-evenly]="true" id="test2"></div>
@@ -447,6 +453,7 @@ describe('JustifyContent Directives', () => {
 
   describe('BulmaIsJustifyContentStartDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-justify-content-start id="test1"></div>
         <div [bu-is-justify-content-start]="true" id="test2"></div>
@@ -504,6 +511,7 @@ describe('JustifyContent Directives', () => {
 
   describe('BulmaIsJustifyContentEndDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-justify-content-end id="test1"></div>
         <div [bu-is-justify-content-end]="true" id="test2"></div>
@@ -561,6 +569,7 @@ describe('JustifyContent Directives', () => {
 
   describe('BulmaIsJustifyContentLeftDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-justify-content-left id="test1"></div>
         <div [bu-is-justify-content-left]="true" id="test2"></div>
@@ -618,6 +627,7 @@ describe('JustifyContent Directives', () => {
 
   describe('BulmaIsJustifyContentRightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-justify-content-right id="test1"></div>
         <div [bu-is-justify-content-right]="true" id="test2"></div>

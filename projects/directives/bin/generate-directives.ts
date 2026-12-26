@@ -49,6 +49,7 @@ describe('${startCase(file).replace(/\s/g, '')} Directives', () => {`;
 
         fileContents += `
 @Directive({
+  standalone: false,
   selector: '[bu-${directive}]'
 })
 export class Bulma${directiveName}Directive implements OnChanges, OnInit {
@@ -92,6 +93,7 @@ export class Bulma${directiveName}Directive implements OnChanges, OnInit {
         specFileContents += `
   describe('Bulma${directiveName}Directive', () => {
     @Component({
+      standalone: false,
       template: \`
         <div bu-${directive} id="test1"></div>
         <div [bu-${directive}]="true" id="test2"></div>

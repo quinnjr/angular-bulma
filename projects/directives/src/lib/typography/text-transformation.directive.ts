@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-capitalized]'
 })
 export class BulmaIsCapitalizedDirective implements OnChanges, OnInit {
@@ -45,6 +46,7 @@ export class BulmaIsCapitalizedDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-lowercase]'
 })
 export class BulmaIsLowercaseDirective implements OnChanges, OnInit {
@@ -86,6 +88,7 @@ export class BulmaIsLowercaseDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-uppercase]'
 })
 export class BulmaIsUppercaseDirective implements OnChanges, OnInit {
@@ -127,6 +130,7 @@ export class BulmaIsUppercaseDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-italic]'
 })
 export class BulmaIsItalicDirective implements OnChanges, OnInit {
@@ -168,6 +172,7 @@ export class BulmaIsItalicDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-underlined]'
 })
 export class BulmaIsUnderlinedDirective implements OnChanges, OnInit {

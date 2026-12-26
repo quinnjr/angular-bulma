@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-shrink-0]'
 })
 export class BulmaIsFlexShrink0Directive implements OnChanges, OnInit {
@@ -45,6 +46,7 @@ export class BulmaIsFlexShrink0Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-shrink-1]'
 })
 export class BulmaIsFlexShrink1Directive implements OnChanges, OnInit {
@@ -88,6 +90,7 @@ export class BulmaIsFlexShrink1Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-shrink-2]'
 })
 export class BulmaIsFlexShrink2Directive implements OnChanges, OnInit {
@@ -131,6 +134,7 @@ export class BulmaIsFlexShrink2Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-shrink-3]'
 })
 export class BulmaIsFlexShrink3Directive implements OnChanges, OnInit {
@@ -174,6 +178,7 @@ export class BulmaIsFlexShrink3Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-shrink-4]'
 })
 export class BulmaIsFlexShrink4Directive implements OnChanges, OnInit {
@@ -217,6 +222,7 @@ export class BulmaIsFlexShrink4Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-shrink-5]'
 })
 export class BulmaIsFlexShrink5Directive implements OnChanges, OnInit {

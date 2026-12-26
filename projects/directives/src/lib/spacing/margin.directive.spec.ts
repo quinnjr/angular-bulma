@@ -16,6 +16,7 @@ import { By } from '@angular/platform-browser';
 describe('Margin Directives', () => {
   describe('BulmaM0Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-m-0 id="test1"></div>
         <div [bu-m-0]="true" id="test2"></div>
@@ -73,6 +74,7 @@ describe('Margin Directives', () => {
 
   describe('BulmaM1Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-m-1 id="test1"></div>
         <div [bu-m-1]="true" id="test2"></div>
@@ -130,6 +132,7 @@ describe('Margin Directives', () => {
 
   describe('BulmaM2Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-m-2 id="test1"></div>
         <div [bu-m-2]="true" id="test2"></div>
@@ -187,6 +190,7 @@ describe('Margin Directives', () => {
 
   describe('BulmaM3Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-m-3 id="test1"></div>
         <div [bu-m-3]="true" id="test2"></div>
@@ -244,6 +248,7 @@ describe('Margin Directives', () => {
 
   describe('BulmaM4Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-m-4 id="test1"></div>
         <div [bu-m-4]="true" id="test2"></div>
@@ -301,6 +306,7 @@ describe('Margin Directives', () => {
 
   describe('BulmaM5Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-m-5 id="test1"></div>
         <div [bu-m-5]="true" id="test2"></div>
@@ -358,6 +364,7 @@ describe('Margin Directives', () => {
 
   describe('BulmaM6Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-m-6 id="test1"></div>
         <div [bu-m-6]="true" id="test2"></div>

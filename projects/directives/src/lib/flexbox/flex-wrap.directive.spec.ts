@@ -12,6 +12,7 @@ import { By } from '@angular/platform-browser';
 describe('FlexWrap Directives', () => {
   describe('BulmaIsFlexNowrapDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-nowrap id="test1"></div>
         <div [bu-is-flex-nowrap]="true" id="test2"></div>
@@ -69,6 +70,7 @@ describe('FlexWrap Directives', () => {
 
   describe('BulmaIsFlexWrapWrapDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-wrap-wrap id="test1"></div>
         <div [bu-is-flex-wrap-wrap]="true" id="test2"></div>
@@ -126,6 +128,7 @@ describe('FlexWrap Directives', () => {
 
   describe('BulmaIsFlexWrapWrapReverseDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-wrap-wrap-reverse id="test1"></div>
         <div [bu-is-flex-wrap-wrap-reverse]="true" id="test2"></div>

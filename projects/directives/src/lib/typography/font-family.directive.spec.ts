@@ -14,6 +14,7 @@ import { By } from '@angular/platform-browser';
 describe('FontFamily Directives', () => {
   describe('BulmaIsFamilySansSerifDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-family-sans-serif id="test1"></div>
         <div [bu-is-family-sans-serif]="true" id="test2"></div>
@@ -71,6 +72,7 @@ describe('FontFamily Directives', () => {
 
   describe('BulmaIsFamilyMonospaceDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-family-monospace id="test1"></div>
         <div [bu-is-family-monospace]="true" id="test2"></div>
@@ -128,6 +130,7 @@ describe('FontFamily Directives', () => {
 
   describe('BulmaIsFamilyPrimaryDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-family-primary id="test1"></div>
         <div [bu-is-family-primary]="true" id="test2"></div>
@@ -185,6 +188,7 @@ describe('FontFamily Directives', () => {
 
   describe('BulmaIsFamilySecondaryDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-family-secondary id="test1"></div>
         <div [bu-is-family-secondary]="true" id="test2"></div>
@@ -242,6 +246,7 @@ describe('FontFamily Directives', () => {
 
   describe('BulmaIsFamilyCodeDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-family-code id="test1"></div>
         <div [bu-is-family-code]="true" id="test2"></div>

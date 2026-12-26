@@ -10,6 +10,7 @@ import {
 } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'bu-image',
   template: `
     <figure class="image" [ngClass]="{ 'is-fullwidth': fullwidth }">

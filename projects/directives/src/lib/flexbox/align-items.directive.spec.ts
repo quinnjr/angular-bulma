@@ -18,6 +18,7 @@ import { By } from '@angular/platform-browser';
 describe('AlignItems Directives', () => {
   describe('BulmaIsAlignItemsStretchDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-items-stretch id="test1"></div>
         <div [bu-is-align-items-stretch]="true" id="test2"></div>
@@ -75,6 +76,7 @@ describe('AlignItems Directives', () => {
 
   describe('BulmaIsAlignItemsFlexStartDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-items-flex-start id="test1"></div>
         <div [bu-is-align-items-flex-start]="true" id="test2"></div>
@@ -138,6 +140,7 @@ describe('AlignItems Directives', () => {
 
   describe('BulmaIsAlignItemsFlexEndDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-items-flex-end id="test1"></div>
         <div [bu-is-align-items-flex-end]="true" id="test2"></div>
@@ -195,6 +198,7 @@ describe('AlignItems Directives', () => {
 
   describe('BulmaIsAlignItemsCenterDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-items-center id="test1"></div>
         <div [bu-is-align-items-center]="true" id="test2"></div>
@@ -252,6 +256,7 @@ describe('AlignItems Directives', () => {
 
   describe('BulmaIsAlignItemsBaselineDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-items-baseline id="test1"></div>
         <div [bu-is-align-items-baseline]="true" id="test2"></div>
@@ -309,6 +314,7 @@ describe('AlignItems Directives', () => {
 
   describe('BulmaIsAlignItemsStartDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-items-start id="test1"></div>
         <div [bu-is-align-items-start]="true" id="test2"></div>
@@ -366,6 +372,7 @@ describe('AlignItems Directives', () => {
 
   describe('BulmaIsAlignItemsEndDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-items-end id="test1"></div>
         <div [bu-is-align-items-end]="true" id="test2"></div>
@@ -423,6 +430,7 @@ describe('AlignItems Directives', () => {
 
   describe('BulmaIsAlignItemsSelfStartDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-items-self-start id="test1"></div>
         <div [bu-is-align-items-self-start]="true" id="test2"></div>
@@ -486,6 +494,7 @@ describe('AlignItems Directives', () => {
 
   describe('BulmaIsAlignItemsSelfEndDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-items-self-end id="test1"></div>
         <div [bu-is-align-items-self-end]="true" id="test2"></div>

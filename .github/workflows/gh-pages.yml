@@ -9,21 +9,16 @@ jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
-      - uses: actions/setup-node@v2
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
         with:
-          node-version: '16'
-      - uses: actions/cache@v2
+          version: 8.15.9
+      - uses: actions/setup-node@v7
         with:
-          path: ~/.pnpm-store
-          key: ${{ runner.os }}-${{ hashFiles('**/pnpm-lock.yaml') }}
-          restore-keys: |
-            ${{ runner.os }}-
-      - uses: pnpm/action-setup@v2.0.1
-        with:
-          version: 6.22.2
-          run_install: true
-      - run: pnpx ng run demo:build:production --base-href ./
+          node-version: '22'
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm run ng run demo:build:production --base-href ./
       - uses: JamesIves/github-pages-deploy-action@4.1.5
         with:
           branch: gh-pages

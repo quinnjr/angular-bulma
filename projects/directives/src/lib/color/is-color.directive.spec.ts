@@ -19,6 +19,7 @@ import { By } from '@angular/platform-browser';
 describe('IsColor Directives', () => {
   describe('BulmaIsPrimaryDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-primary id="test1"></div>
         <div [bu-is-primary]="true" id="test2"></div>
@@ -76,6 +77,7 @@ describe('IsColor Directives', () => {
 
   describe('BulmaIsInfoDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-info id="test1"></div>
         <div [bu-is-info]="true" id="test2"></div>
@@ -133,6 +135,7 @@ describe('IsColor Directives', () => {
 
   describe('BulmaIsLinkDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-link id="test1"></div>
         <div [bu-is-link]="true" id="test2"></div>
@@ -190,6 +193,7 @@ describe('IsColor Directives', () => {
 
   describe('BulmaIsSuccessDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-success id="test1"></div>
         <div [bu-is-success]="true" id="test2"></div>
@@ -247,6 +251,7 @@ describe('IsColor Directives', () => {
 
   describe('BulmaIsWarningDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-warning id="test1"></div>
         <div [bu-is-warning]="true" id="test2"></div>
@@ -304,6 +309,7 @@ describe('IsColor Directives', () => {
 
   describe('BulmaIsDangerDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-danger id="test1"></div>
         <div [bu-is-danger]="true" id="test2"></div>
@@ -361,6 +367,7 @@ describe('IsColor Directives', () => {
 
   describe('BulmaIsBlackDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-black id="test1"></div>
         <div [bu-is-black]="true" id="test2"></div>
@@ -418,6 +425,7 @@ describe('IsColor Directives', () => {
 
   describe('BulmaIsDarkDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-dark id="test1"></div>
         <div [bu-is-dark]="true" id="test2"></div>
@@ -475,6 +483,7 @@ describe('IsColor Directives', () => {
 
   describe('BulmaIsLightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-light id="test1"></div>
         <div [bu-is-light]="true" id="test2"></div>
@@ -532,6 +541,7 @@ describe('IsColor Directives', () => {
 
   describe('BulmaIsWhiteDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-white id="test1"></div>
         <div [bu-is-white]="true" id="test2"></div>

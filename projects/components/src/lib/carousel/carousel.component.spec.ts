@@ -5,6 +5,7 @@ import { BulmaCarouselModule } from '.';
 import { BulmaCarouselComponent } from './carousel.component';
 
 @Component({
+  standalone: false,
   template: `
     <bu-carousel [wrap]="wrap">
       <ng-template buCarouselSlide id="one">One</ng-template>

@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-size-1]'
 })
 export class BulmaIsSize1Directive implements OnChanges, OnInit {
@@ -43,6 +44,7 @@ export class BulmaIsSize1Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-size-2]'
 })
 export class BulmaIsSize2Directive implements OnChanges, OnInit {
@@ -84,6 +86,7 @@ export class BulmaIsSize2Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-size-3]'
 })
 export class BulmaIsSize3Directive implements OnChanges, OnInit {
@@ -125,6 +128,7 @@ export class BulmaIsSize3Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-size-4]'
 })
 export class BulmaIsSize4Directive implements OnChanges, OnInit {
@@ -166,6 +170,7 @@ export class BulmaIsSize4Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-size-5]'
 })
 export class BulmaIsSize5Directive implements OnChanges, OnInit {
@@ -207,6 +212,7 @@ export class BulmaIsSize5Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-size-6]'
 })
 export class BulmaIsSize6Directive implements OnChanges, OnInit {
@@ -248,6 +254,7 @@ export class BulmaIsSize6Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-size-7]'
 })
 export class BulmaIsSize7Directive implements OnChanges, OnInit {

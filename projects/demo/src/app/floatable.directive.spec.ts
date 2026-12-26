@@ -4,6 +4,7 @@ import { By } from '@angular/platform-browser';
 import { FloatableDirective } from './floatable.directive';
 
 @Component({
+  standalone: false,
   template: `<div appFloatable></div>`
 })
 class TestComponent {}

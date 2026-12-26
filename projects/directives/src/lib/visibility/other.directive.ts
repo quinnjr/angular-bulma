@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-invisible]'
 })
 export class BulmaIsInvisibleDirective implements OnChanges, OnInit {
@@ -43,6 +44,7 @@ export class BulmaIsInvisibleDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-hidden]'
 })
 export class BulmaIsHiddenDirective implements OnChanges, OnInit {
@@ -84,6 +86,7 @@ export class BulmaIsHiddenDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-sr-only]'
 })
 export class BulmaIsSrOnlyDirective implements OnChanges, OnInit {
