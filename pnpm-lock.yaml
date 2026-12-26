@@ -4,198 +4,197 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-importers:
+dependencies:
+  tslib:
+    specifier: ^2.3.1
+    version: 2.4.1
 
-  .:
-    dependencies:
-      tslib:
-        specifier: ^2.3.1
-        version: 2.4.1
-    optionalDependencies:
-      cypress:
-        specifier: ^9.1.1
-        version: 9.7.0
-    devDependencies:
-      '@angular-builders/custom-webpack':
-        specifier: ^20.0.0
-        version: 20.0.0(@angular/compiler-cli@20.3.36)(@angular/compiler@20.3.36)(@angular/core@20.3.36)(@angular/platform-browser@20.3.36)(@types/node@22.20.8)(jest@29.7.0)(less@4.9.0)(ng-packagr@20.3.2)(postcss@8.5.23)(tslib@2.4.1)(typescript@5.9.3)
-      '@angular-builders/jest':
-        specifier: ^20.0.0
-        version: 20.0.0(@angular-devkit/build-angular@20.3.43)(@angular/compiler-cli@20.3.36)(@angular/core@20.3.36)(@angular/platform-browser-dynamic@20.3.36)(@babel/core@7.20.7)(@types/node@22.20.8)(babel-jest@29.3.1)(jest@29.7.0)(typescript@5.9.3)
-      '@angular-devkit/architect':
-        specifier: ^0.2003.43
-        version: 0.2003.43
-      '@angular-devkit/build-angular':
-        specifier: ^20.3.43
-        version: 20.3.43(@angular/compiler-cli@20.3.36)(@angular/compiler@20.3.36)(@angular/core@20.3.36)(@angular/platform-browser@20.3.36)(@types/node@22.20.8)(jest@29.7.0)(ng-packagr@20.3.2)(typescript@5.9.3)
-      '@angular-devkit/core':
-        specifier: ^20.3.43
-        version: 20.3.43
-      '@angular-devkit/schematics':
-        specifier: ^20.3.43
-        version: 20.3.43
-      '@angular-eslint/builder':
-        specifier: ^20.7.0
-        version: 20.7.0(eslint@8.57.1)(typescript@5.9.3)
-      '@angular-eslint/eslint-plugin':
-        specifier: ^20.7.0
-        version: 20.7.0(@typescript-eslint/utils@8.77.0)(eslint@8.57.1)(typescript@5.9.3)
-      '@angular-eslint/eslint-plugin-template':
-        specifier: ^20.7.0
-        version: 20.7.0(@angular-eslint/template-parser@20.7.0)(@typescript-eslint/types@8.77.0)(@typescript-eslint/utils@8.77.0)(eslint@8.57.1)(typescript@5.9.3)
-      '@angular-eslint/schematics':
-        specifier: ^20.7.0
-        version: 20.7.0(@angular-eslint/template-parser@20.7.0)(@typescript-eslint/types@8.77.0)(@typescript-eslint/utils@8.77.0)(eslint@8.57.1)(typescript@5.9.3)
-      '@angular-eslint/template-parser':
-        specifier: ^20.7.0
-        version: 20.7.0(eslint@8.57.1)(typescript@5.9.3)
-      '@angular/cli':
-        specifier: ^20.3.43
-        version: 20.3.43(@types/node@22.20.8)
-      '@angular/common':
-        specifier: ^20.3.36
-        version: 20.3.36(@angular/core@20.3.36)(rxjs@7.8.0)
-      '@angular/compiler':
-        specifier: ^20.3.36
-        version: 20.3.36
-      '@angular/compiler-cli':
-        specifier: ^20.3.36
-        version: 20.3.36(@angular/compiler@20.3.36)(typescript@5.9.3)
-      '@angular/core':
-        specifier: ^20.3.36
-        version: 20.3.36(@angular/compiler@20.3.36)(rxjs@7.8.0)(zone.js@0.15.1)
-      '@angular/platform-browser':
-        specifier: ^20.3.36
-        version: 20.3.36(@angular/common@20.3.36)(@angular/core@20.3.36)
-      '@angular/platform-browser-dynamic':
-        specifier: ^20.3.36
-        version: 20.3.36(@angular/common@20.3.36)(@angular/compiler@20.3.36)(@angular/core@20.3.36)(@angular/platform-browser@20.3.36)
-      '@angular/router':
-        specifier: ^20.3.36
-        version: 20.3.36(@angular/common@20.3.36)(@angular/core@20.3.36)(@angular/platform-browser@20.3.36)(rxjs@7.8.0)
-      '@babel/core':
-        specifier: ^7.16.5
-        version: 7.20.7
-      '@babel/preset-env':
-        specifier: ^7.16.5
-        version: 7.20.2(@babel/core@7.20.7)
-      '@fortawesome/fontawesome-free':
-        specifier: ^5.15.4
-        version: 5.15.4
-      '@types/jest':
-        specifier: ^29.2.4
-        version: 29.2.4
-      '@types/lodash.isboolean':
-        specifier: ^3.0.6
-        version: 3.0.7
-      '@types/lodash.mergewith':
-        specifier: ^4.6.6
-        version: 4.6.7
-      '@types/lodash.startcase':
-        specifier: ^4.4.6
-        version: 4.4.7
-      '@types/lodash.upperfirst':
-        specifier: ^4.3.6
-        version: 4.3.7
-      '@types/node':
-        specifier: ^22.19.0
-        version: 22.20.8
-      '@typescript-eslint/eslint-plugin':
-        specifier: ^8.77.0
-        version: 8.77.0(@typescript-eslint/parser@8.77.0)(eslint@8.57.1)(typescript@5.9.3)
-      '@typescript-eslint/parser':
-        specifier: ^8.77.0
-        version: 8.77.0(eslint@8.57.1)(typescript@5.9.3)
-      babel-jest:
-        specifier: ^29.3.1
-        version: 29.3.1(@babel/core@7.20.7)
-      bulma:
-        specifier: ^0.9.3
-        version: 0.9.4
-      esbuild:
-        specifier: ^0.16.10
-        version: 0.16.10
-      eslint:
-        specifier: ^8.57.1
-        version: 8.57.1
-      eslint-config-prettier:
-        specifier: ^8.3.0
-        version: 8.5.0(eslint@8.57.1)
-      eslint-plugin-import:
-        specifier: ^2.25.3
-        version: 2.26.0(@typescript-eslint/parser@8.77.0)(eslint@8.57.1)
-      eslint-plugin-jest:
-        specifier: ^29.18.3
-        version: 29.18.3(@typescript-eslint/eslint-plugin@8.77.0)(eslint@8.57.1)(jest@29.7.0)(typescript@5.9.3)
-      eslint-plugin-jsdoc:
-        specifier: ^39.6.4
-        version: 39.6.4(eslint@8.57.1)
-      eslint-plugin-prefer-arrow:
-        specifier: ^1.2.3
-        version: 1.2.3(eslint@8.57.1)
-      eslint-plugin-prettier:
-        specifier: ^4.0.0
-        version: 4.2.1(eslint-config-prettier@8.5.0)(eslint@8.57.1)(prettier@2.8.1)
-      eslint-plugin-rxjs:
-        specifier: ^5.0.2
-        version: 5.0.2(eslint@8.57.1)(typescript@5.9.3)
-      glob:
-        specifier: ^14.0.6
-        version: 14.0.9
-      highlight.js:
-        specifier: ^11.11.1
-        version: 11.13.0
-      husky:
-        specifier: ^7.0.4
-        version: 7.0.4
-      jest:
-        specifier: ^29.7.0
-        version: 29.7.0(@types/node@22.20.8)(ts-node@10.9.1)
-      jest-preset-angular:
-        specifier: ^14.6.0
-        version: 14.6.2(@angular/compiler-cli@20.3.36)(@angular/core@20.3.36)(@angular/platform-browser-dynamic@20.3.36)(@babel/core@7.20.7)(babel-jest@29.3.1)(jest@29.7.0)(typescript@5.9.3)
-      lodash.isboolean:
-        specifier: ^3.0.3
-        version: 3.0.3
-      lodash.mergewith:
-        specifier: ^4.6.2
-        version: 4.6.2
-      lodash.startcase:
-        specifier: ^4.4.0
-        version: 4.4.0
-      lodash.upperfirst:
-        specifier: ^4.3.1
-        version: 4.3.1
-      ng-packagr:
-        specifier: ^20.3.2
-        version: 20.3.2(@angular/compiler-cli@20.3.36)(tslib@2.4.1)(typescript@5.9.3)
-      prettier:
-        specifier: ^2.5.1
-        version: 2.8.1
-      prettier-eslint:
-        specifier: ^13.0.0
-        version: 13.0.0
-      rxjs:
-        specifier: ^7.4.0
-        version: 7.8.0
-      terser-webpack-plugin:
-        specifier: ^5.2.5
-        version: 5.3.6(esbuild@0.16.10)(webpack@5.76.0)
-      ts-jest:
-        specifier: ^29.0.3
-        version: 29.0.3(@babel/core@7.20.7)(babel-jest@29.3.1)(esbuild@0.16.10)(jest@29.7.0)(typescript@5.9.3)
-      ts-node:
-        specifier: ^10.4.0
-        version: 10.9.1(@types/node@22.20.8)(typescript@5.9.3)
-      typescript:
-        specifier: ~5.9.3
-        version: 5.9.3
-      webpack:
-        specifier: ^5.76.0
-        version: 5.76.0(esbuild@0.16.10)
-      zone.js:
-        specifier: ~0.15.1
-        version: 0.15.1
+optionalDependencies:
+  cypress:
+    specifier: ^9.1.1
+    version: 9.7.0
+
+devDependencies:
+  '@angular-builders/custom-webpack':
+    specifier: ^20.0.0
+    version: 20.0.0(@angular/compiler-cli@20.3.36)(@angular/compiler@20.3.36)(@angular/core@20.3.36)(@angular/platform-browser@20.3.36)(@types/node@22.20.8)(jest@29.7.0)(less@4.9.0)(ng-packagr@20.3.2)(postcss@8.5.23)(tslib@2.4.1)(typescript@5.9.3)
+  '@angular-builders/jest':
+    specifier: ^20.0.0
+    version: 20.0.0(@angular-devkit/build-angular@20.3.43)(@angular/compiler-cli@20.3.36)(@angular/core@20.3.36)(@angular/platform-browser-dynamic@20.3.36)(@babel/core@7.20.7)(@types/node@22.20.8)(babel-jest@29.3.1)(jest@29.7.0)(typescript@5.9.3)
+  '@angular-devkit/architect':
+    specifier: ^0.2003.43
+    version: 0.2003.43
+  '@angular-devkit/build-angular':
+    specifier: ^20.3.43
+    version: 20.3.43(@angular/compiler-cli@20.3.36)(@angular/compiler@20.3.36)(@angular/core@20.3.36)(@angular/platform-browser@20.3.36)(@types/node@22.20.8)(jest@29.7.0)(ng-packagr@20.3.2)(typescript@5.9.3)
+  '@angular-devkit/core':
+    specifier: ^20.3.43
+    version: 20.3.43
+  '@angular-devkit/schematics':
+    specifier: ^20.3.43
+    version: 20.3.43
+  '@angular-eslint/builder':
+    specifier: ^20.7.0
+    version: 20.7.0(eslint@8.57.1)(typescript@5.9.3)
+  '@angular-eslint/eslint-plugin':
+    specifier: ^20.7.0
+    version: 20.7.0(@typescript-eslint/utils@8.77.0)(eslint@8.57.1)(typescript@5.9.3)
+  '@angular-eslint/eslint-plugin-template':
+    specifier: ^20.7.0
+    version: 20.7.0(@angular-eslint/template-parser@20.7.0)(@typescript-eslint/types@8.77.0)(@typescript-eslint/utils@8.77.0)(eslint@8.57.1)(typescript@5.9.3)
+  '@angular-eslint/schematics':
+    specifier: ^20.7.0
+    version: 20.7.0(@angular-eslint/template-parser@20.7.0)(@typescript-eslint/types@8.77.0)(@typescript-eslint/utils@8.77.0)(eslint@8.57.1)(typescript@5.9.3)
+  '@angular-eslint/template-parser':
+    specifier: ^20.7.0
+    version: 20.7.0(eslint@8.57.1)(typescript@5.9.3)
+  '@angular/cli':
+    specifier: ^20.3.43
+    version: 20.3.43(@types/node@22.20.8)
+  '@angular/common':
+    specifier: ^20.3.36
+    version: 20.3.36(@angular/core@20.3.36)(rxjs@7.8.0)
+  '@angular/compiler':
+    specifier: ^20.3.36
+    version: 20.3.36
+  '@angular/compiler-cli':
+    specifier: ^20.3.36
+    version: 20.3.36(@angular/compiler@20.3.36)(typescript@5.9.3)
+  '@angular/core':
+    specifier: ^20.3.36
+    version: 20.3.36(@angular/compiler@20.3.36)(rxjs@7.8.0)(zone.js@0.15.1)
+  '@angular/platform-browser':
+    specifier: ^20.3.36
+    version: 20.3.36(@angular/common@20.3.36)(@angular/core@20.3.36)
+  '@angular/platform-browser-dynamic':
+    specifier: ^20.3.36
+    version: 20.3.36(@angular/common@20.3.36)(@angular/compiler@20.3.36)(@angular/core@20.3.36)(@angular/platform-browser@20.3.36)
+  '@angular/router':
+    specifier: ^20.3.36
+    version: 20.3.36(@angular/common@20.3.36)(@angular/core@20.3.36)(@angular/platform-browser@20.3.36)(rxjs@7.8.0)
+  '@babel/core':
+    specifier: ^7.16.5
+    version: 7.20.7
+  '@babel/preset-env':
+    specifier: ^7.16.5
+    version: 7.20.2(@babel/core@7.20.7)
+  '@fortawesome/fontawesome-free':
+    specifier: ^5.15.4
+    version: 5.15.4
+  '@types/jest':
+    specifier: ^29.2.4
+    version: 29.2.4
+  '@types/lodash.isboolean':
+    specifier: ^3.0.6
+    version: 3.0.7
+  '@types/lodash.mergewith':
+    specifier: ^4.6.6
+    version: 4.6.7
+  '@types/lodash.startcase':
+    specifier: ^4.4.6
+    version: 4.4.7
+  '@types/lodash.upperfirst':
+    specifier: ^4.3.6
+    version: 4.3.7
+  '@types/node':
+    specifier: ^22.19.0
+    version: 22.20.8
+  '@typescript-eslint/eslint-plugin':
+    specifier: ^8.77.0
+    version: 8.77.0(@typescript-eslint/parser@8.77.0)(eslint@8.57.1)(typescript@5.9.3)
+  '@typescript-eslint/parser':
+    specifier: ^8.77.0
+    version: 8.77.0(eslint@8.57.1)(typescript@5.9.3)
+  babel-jest:
+    specifier: ^29.3.1
+    version: 29.3.1(@babel/core@7.20.7)
+  bulma:
+    specifier: ^0.9.3
+    version: 0.9.4
+  esbuild:
+    specifier: ^0.16.10
+    version: 0.16.10
+  eslint:
+    specifier: ^8.57.1
+    version: 8.57.1
+  eslint-config-prettier:
+    specifier: ^8.3.0
+    version: 8.5.0(eslint@8.57.1)
+  eslint-plugin-import:
+    specifier: ^2.25.3
+    version: 2.26.0(@typescript-eslint/parser@8.77.0)(eslint@8.57.1)
+  eslint-plugin-jest:
+    specifier: ^29.18.3
+    version: 29.18.3(@typescript-eslint/eslint-plugin@8.77.0)(eslint@8.57.1)(jest@29.7.0)(typescript@5.9.3)
+  eslint-plugin-jsdoc:
+    specifier: ^39.6.4
+    version: 39.6.4(eslint@8.57.1)
+  eslint-plugin-prefer-arrow:
+    specifier: ^1.2.3
+    version: 1.2.3(eslint@8.57.1)
+  eslint-plugin-prettier:
+    specifier: ^4.0.0
+    version: 4.2.1(eslint-config-prettier@8.5.0)(eslint@8.57.1)(prettier@2.8.1)
+  eslint-plugin-rxjs:
+    specifier: ^5.0.2
+    version: 5.0.2(eslint@8.57.1)(typescript@5.9.3)
+  glob:
+    specifier: ^14.0.6
+    version: 15.0.15
+  highlight.js:
+    specifier: ^11.11.1
+    version: 11.13.0
+  husky:
+    specifier: ^7.0.4
+    version: 7.0.4
+  jest:
+    specifier: ^29.7.0
+    version: 29.7.0(@types/node@22.20.8)(ts-node@10.9.1)
+  jest-preset-angular:
+    specifier: ^14.6.0
+    version: 14.6.2(@angular/compiler-cli@20.3.36)(@angular/core@20.3.36)(@angular/platform-browser-dynamic@20.3.36)(@babel/core@7.20.7)(babel-jest@29.3.1)(jest@29.7.0)(typescript@5.9.3)
+  lodash.isboolean:
+    specifier: ^3.0.3
+    version: 3.0.3
+  lodash.mergewith:
+    specifier: ^4.6.2
+    version: 4.6.2
+  lodash.startcase:
+    specifier: ^4.4.0
+    version: 4.4.0
+  lodash.upperfirst:
+    specifier: ^4.3.1
+    version: 4.3.1
+  ng-packagr:
+    specifier: ^20.3.2
+    version: 20.3.2(@angular/compiler-cli@20.3.36)(tslib@2.4.1)(typescript@5.9.3)
+  prettier:
+    specifier: ^2.5.1
+    version: 2.8.1
+  prettier-eslint:
+    specifier: ^13.0.0
+    version: 13.0.0
+  rxjs:
+    specifier: ^7.4.0
+    version: 7.8.0
+  terser-webpack-plugin:
+    specifier: ^5.2.5
+    version: 5.3.6(esbuild@0.16.10)(webpack@5.76.0)
+  ts-jest:
+    specifier: ^29.0.3
+    version: 29.0.3(@babel/core@7.20.7)(babel-jest@29.3.1)(esbuild@0.16.10)(jest@29.7.0)(typescript@5.9.3)
+  ts-node:
+    specifier: ^10.4.0
+    version: 10.9.1(@types/node@22.20.8)(typescript@5.9.3)
+  typescript:
+    specifier: ~5.9.3
+    version: 5.9.3
+  webpack:
+    specifier: ^5.76.0
+    version: 5.76.0(esbuild@0.16.10)
+  zone.js:
+    specifier: ~0.15.1
+    version: 0.15.1
 
 packages:
 
@@ -4265,7 +4264,7 @@ packages:
       ignore: 4.0.6
       import-fresh: 3.3.0
       js-yaml: 3.14.1
-      minimatch: 3.1.2
+      minimatch: 3.1.5
       strip-json-comments: 3.1.1
     transitivePeerDependencies:
       - supports-color
@@ -4332,7 +4331,7 @@ packages:
     dependencies:
       '@humanwhocodes/object-schema': 1.2.1
       debug: 4.3.4(supports-color@8.1.1)
-      minimatch: 3.1.2
+      minimatch: 3.1.5
     transitivePeerDependencies:
       - supports-color
     dev: true
@@ -6793,8 +6792,8 @@ packages:
       '@types/yargs-parser': 21.0.0
     dev: true
 
-  /@types/yauzl@2.10.0:
-    resolution: {integrity: sha512-Cn6WYCm0tXv8p6k+A8PvbDG763EDpBoTzHdA+Q/MF6H3sapGjCm9NzoaJncJS9tUKSuCoDs9XHxYYsQDgxR6kw==}
+  /@types/yauzl@2.10.3:
+    resolution: {integrity: sha512-oJoftv0LSuaDZE3Le4DbKX+KS9G36NzOeSap90UIK0yMA/NhKJhqlSGtNDORNRaIbQfzjXDrQa0ytJ6mNRGz/Q==}
     requiresBuild: true
     dependencies:
       '@types/node': 22.20.8
@@ -8095,8 +8094,8 @@ packages:
     resolution: {integrity: sha512-JZOSA7Mo9sNGB8+UjSgzdLtokWAky1zbztM3WRLCbZ70/3cTANmQmOdR7y2g+J0e2WXywy1yS468tY+IruqEww==}
     dev: true
 
-  /brace-expansion@1.1.11:
-    resolution: {integrity: sha512-iCuPHDFgrHX7H2vEI/5xpz07zSHB00TpugqhmYtVmMO6518mCuRMoOYFldEBl0g187ufozdaHgWKcYFb61qGiA==}
+  /brace-expansion@1.1.22:
+    resolution: {integrity: sha512-CKLDTuSsN0+r1ThM0WkzzBI7dnPI6xEGfa/JnVYIK9JNBA1N1NyPwXVHor//NKD/y3sDxp764sZdLhFK7pH8XQ==}
     dependencies:
       balanced-match: 1.0.2
       concat-map: 0.0.1
@@ -9689,7 +9688,7 @@ packages:
       json-stable-stringify-without-jsonify: 1.0.1
       levn: 0.4.1
       lodash.merge: 4.6.2
-      minimatch: 3.1.2
+      minimatch: 3.1.5
       natural-compare: 1.4.0
       optionator: 0.9.1
       progress: 2.0.3
@@ -10037,7 +10036,7 @@ packages:
       get-stream: 5.2.0
       yauzl: 2.10.0
     optionalDependencies:
-      '@types/yauzl': 2.10.0
+      '@types/yauzl': 2.10.3
     transitivePeerDependencies:
       - supports-color
     dev: false
@@ -10481,13 +10480,12 @@ packages:
       path-scurry: 2.0.2
     dev: true
 
-  /glob@14.0.9:
-    resolution: {integrity: sha512-b/6Wnp44YaDWEjgsUduPeOq2X/1/ZvhRpSOwKI5+QpCtLKGpCydMXuQDcmiqFOVosTOoI+g7vXwZrmpz9bU9Lw==}
-    engines: {node: 18 || 20 || >=22}
+  /glob@15.0.15:
+    resolution: {integrity: sha512-pCsvw1D5SH+xXpdQlJvTeWpC7KaiRK0B5odOKqhtRa5UgOOWlsfdT62vjwNqALiNhRpsy9EY9WhlkTmdtE2lZg==}
+    engines: {node: 20 || >=22}
     dependencies:
       minimatch: 11.0.27
-      minipass: 7.1.3
-      path-scurry: 3.0.3
+      path-scurry: 4.1.6
     dev: true
 
   /glob@7.2.3:
@@ -10497,7 +10495,7 @@ packages:
       fs.realpath: 1.0.0
       inflight: 1.0.6
       inherits: 2.0.4
-      minimatch: 3.1.2
+      minimatch: 3.1.5
       once: 1.4.0
       path-is-absolute: 1.0.1
 
@@ -10550,6 +10548,7 @@ packages:
 
   /graceful-fs@4.2.12:
     resolution: {integrity: sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==}
+    dev: true
 
   /graphemer@1.4.0:
     resolution: {integrity: sha512-EtKwoO6kxCL9WO5xipiHTZlSzBm7WLT627TqC/uVRd0HKmq8NXyebnNYxDoBi7wt8eTWrUrKXCOVaFq9x1kgag==}
@@ -12092,7 +12091,7 @@ packages:
     dependencies:
       universalify: 2.0.0
     optionalDependencies:
-      graceful-fs: 4.2.12
+      graceful-fs: 4.2.10
     dev: false
     optional: true
 
@@ -12172,7 +12171,7 @@ packages:
       graceful-fs: 4.2.12
       make-dir: 5.1.0
       mime: 1.6.0
-      needle: 3.2.0
+      needle: 3.5.2
       probe-image-size: 7.5.0
       source-map: 0.6.1
     transitivePeerDependencies:
@@ -12191,7 +12190,7 @@ packages:
       graceful-fs: 4.2.12
       make-dir: 5.1.0
       mime: 1.6.0
-      needle: 3.2.0
+      needle: 3.5.2
       probe-image-size: 7.5.0
       source-map: 0.6.1
     transitivePeerDependencies:
@@ -12633,7 +12632,13 @@ packages:
   /minimatch@3.1.2:
     resolution: {integrity: sha512-J7p63hRiAjw1NDEww1W7i37+ByIrOWO5XQQAzZ3VOcL0PNybwpfmV/N05zFAzwQ9USyEcX6t3UO+K5aqBQOIHw==}
     dependencies:
-      brace-expansion: 1.1.11
+      brace-expansion: 1.1.22
+    dev: true
+
+  /minimatch@3.1.5:
+    resolution: {integrity: sha512-VgjWUsnnT6n+NUk6eZq77zeFdpW2LWDzP6zFGrCbHXiYNul5Dzqk2HHQ5uFH2DNW5Xbp8+jVzaeNt94ssEEl4w==}
+    dependencies:
+      brace-expansion: 1.1.22
 
   /minimist@1.2.7:
     resolution: {integrity: sha512-bzfL1YUZsP41gmu/qjrEk0Q6i2ix/cVeAhbCbqH9u3zYutS1cLg00qhrD0M2MVdCcx4Sc0UpP2eBWo9rotpq6g==}
@@ -12846,17 +12851,14 @@ packages:
     dev: true
     optional: true
 
-  /needle@3.2.0:
-    resolution: {integrity: sha512-oUvzXnyLiVyVGoianLijF9O/RecZUf7TkBfimjGrLM4eQhXyeJwM6GeAWccwfQ9aa4gMCZKqhAOuLaMIcQxajQ==}
+  /needle@3.5.2:
+    resolution: {integrity: sha512-J/5SQ98P+1zuGyoWYQQSm2SXI18RLYAcAogphaKURQsiz3RLjfFKbNP8u2QqQXbGmhSiXL3H6MpOcAHCXFWVew==}
     engines: {node: '>= 4.4.x'}
     hasBin: true
     requiresBuild: true
     dependencies:
-      debug: 3.2.7(supports-color@8.1.1)
       iconv-lite: 0.6.3
       sax: 1.2.4
-    transitivePeerDependencies:
-      - supports-color
     dev: true
     optional: true
 
@@ -13379,12 +13381,9 @@ packages:
       minipass: 7.1.3
     dev: true
 
-  /path-scurry@3.0.3:
-    resolution: {integrity: sha512-Ie3c3F+7WJOUCr0r8V8uEunY5Sj4PGFDoBZvFw7JmHJs/+H5GZK+GsIM8tHMcZy7c27Zj+U1NOcVzqlC7tBJpg==}
-    engines: {node: 18 || 20 || >=22}
-    dependencies:
-      lru-cache: 11.6.8
-      minipass: 7.1.3
+  /path-scurry@4.1.6:
+    resolution: {integrity: sha512-s/ShmLvkGuw2IJ86bTLN+/CdttmMGWtmRjpgeaWCgisossA+iAxvIGuwaQvmTjNap7GXDgoN6Dan+X9G7z8I1g==}
+    engines: {node: 20 || >=22}
     dev: true
 
   /path-to-regexp@0.1.13:
@@ -15053,7 +15052,7 @@ packages:
     dependencies:
       '@istanbuljs/schema': 0.1.3
       glob: 7.2.3
-      minimatch: 3.1.2
+      minimatch: 3.1.5
     dev: true
 
   /text-table@0.2.0:
