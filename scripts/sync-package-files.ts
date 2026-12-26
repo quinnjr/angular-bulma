@@ -1,11 +1,11 @@
-import glob from 'glob';
+import { globSync } from 'glob';
 import { resolve } from 'path';
 import { promises as fs } from 'fs';
 
 import pkg from '../package.json';
 
 const main = async () => {
-  const projects = glob.sync(resolve(__dirname, '../projects/**/package.json'));
+  const projects = globSync(resolve(__dirname, '../projects/**/package.json'));
 
   for(const project of projects) {
     let json = JSON.parse(await (await fs.readFile(project)).toString());
