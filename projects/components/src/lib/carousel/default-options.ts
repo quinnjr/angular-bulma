@@ -35,7 +35,7 @@ export const BULMA_CAROUSEL_DEFAULT_OPTIONS: BulmaCarouselOptions = {
   ],
   icons: {
     previous: `
-      <svg viewBox="0 0 50 80 xml:space="preserve">
+      <svg viewBox="0 0 50 80" xml:space="preserve">
         <polyline fill="currentColor" strokeWidth=".5rem" stroke-linecap="round" stroke-linejoin="round" points="45.63,75.8 0.375,38.087 45.63,0.375" />
       </svg>`,
     next: `
