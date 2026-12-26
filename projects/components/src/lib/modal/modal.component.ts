@@ -1,6 +1,7 @@
 import { Component, Input, Output, EventEmitter } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'bu-modal',
   /* eslint-disable prettier/prettier */
   template: `

@@ -18,6 +18,7 @@ import { By } from '@angular/platform-browser';
 describe('Hide Directives', () => {
   describe('BulmaIsHiddenMobileDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-hidden-mobile id="test1"></div>
         <div [bu-is-hidden-mobile]="true" id="test2"></div>
@@ -75,6 +76,7 @@ describe('Hide Directives', () => {
 
   describe('BulmaIsHiddenTabletOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-hidden-tablet-only id="test1"></div>
         <div [bu-is-hidden-tablet-only]="true" id="test2"></div>
@@ -132,6 +134,7 @@ describe('Hide Directives', () => {
 
   describe('BulmaIsHiddenDesktopOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-hidden-desktop-only id="test1"></div>
         <div [bu-is-hidden-desktop-only]="true" id="test2"></div>
@@ -189,6 +192,7 @@ describe('Hide Directives', () => {
 
   describe('BulmaIsHiddenWidescreenOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-hidden-widescreen-only id="test1"></div>
         <div [bu-is-hidden-widescreen-only]="true" id="test2"></div>
@@ -252,6 +256,7 @@ describe('Hide Directives', () => {
 
   describe('BulmaIsHiddenTouchDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-hidden-touch id="test1"></div>
         <div [bu-is-hidden-touch]="true" id="test2"></div>
@@ -309,6 +314,7 @@ describe('Hide Directives', () => {
 
   describe('BulmaIsHiddenTabletDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-hidden-tablet id="test1"></div>
         <div [bu-is-hidden-tablet]="true" id="test2"></div>
@@ -366,6 +372,7 @@ describe('Hide Directives', () => {
 
   describe('BulmaIsHiddenDesktopDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-hidden-desktop id="test1"></div>
         <div [bu-is-hidden-desktop]="true" id="test2"></div>
@@ -423,6 +430,7 @@ describe('Hide Directives', () => {
 
   describe('BulmaIsHiddenWidescreenDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-hidden-widescreen id="test1"></div>
         <div [bu-is-hidden-widescreen]="true" id="test2"></div>
@@ -480,6 +488,7 @@ describe('Hide Directives', () => {
 
   describe('BulmaIsHiddenFullhdDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-hidden-fullhd id="test1"></div>
         <div [bu-is-hidden-fullhd]="true" id="test2"></div>

@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-block-mobile]'
 })
 export class BulmaIsBlockMobileDirective implements OnChanges, OnInit {
@@ -45,6 +46,7 @@ export class BulmaIsBlockMobileDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-block-tablet-only]'
 })
 export class BulmaIsBlockTabletOnlyDirective implements OnChanges, OnInit {
@@ -88,6 +90,7 @@ export class BulmaIsBlockTabletOnlyDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-block-desktop-only]'
 })
 export class BulmaIsBlockDesktopOnlyDirective implements OnChanges, OnInit {
@@ -131,6 +134,7 @@ export class BulmaIsBlockDesktopOnlyDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-block-widescreen-only]'
 })
 export class BulmaIsBlockWidescreenOnlyDirective implements OnChanges, OnInit {
@@ -178,6 +182,7 @@ export class BulmaIsBlockWidescreenOnlyDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-block-touch]'
 })
 export class BulmaIsBlockTouchDirective implements OnChanges, OnInit {
@@ -219,6 +224,7 @@ export class BulmaIsBlockTouchDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-block-tablet]'
 })
 export class BulmaIsBlockTabletDirective implements OnChanges, OnInit {
@@ -262,6 +268,7 @@ export class BulmaIsBlockTabletDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-block-desktop]'
 })
 export class BulmaIsBlockDesktopDirective implements OnChanges, OnInit {
@@ -305,6 +312,7 @@ export class BulmaIsBlockDesktopDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-block-widescreen]'
 })
 export class BulmaIsBlockWidescreenDirective implements OnChanges, OnInit {
@@ -348,6 +356,7 @@ export class BulmaIsBlockWidescreenDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-block-fullhd]'
 })
 export class BulmaIsBlockFullhdDirective implements OnChanges, OnInit {
@@ -391,6 +400,7 @@ export class BulmaIsBlockFullhdDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-mobile]'
 })
 export class BulmaIsFlexMobileDirective implements OnChanges, OnInit {
@@ -432,6 +442,7 @@ export class BulmaIsFlexMobileDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-tablet-only]'
 })
 export class BulmaIsFlexTabletOnlyDirective implements OnChanges, OnInit {
@@ -475,6 +486,7 @@ export class BulmaIsFlexTabletOnlyDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-desktop-only]'
 })
 export class BulmaIsFlexDesktopOnlyDirective implements OnChanges, OnInit {
@@ -518,6 +530,7 @@ export class BulmaIsFlexDesktopOnlyDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-widescreen-only]'
 })
 export class BulmaIsFlexWidescreenOnlyDirective implements OnChanges, OnInit {
@@ -561,6 +574,7 @@ export class BulmaIsFlexWidescreenOnlyDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-touch]'
 })
 export class BulmaIsFlexTouchDirective implements OnChanges, OnInit {
@@ -602,6 +616,7 @@ export class BulmaIsFlexTouchDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-tablet]'
 })
 export class BulmaIsFlexTabletDirective implements OnChanges, OnInit {
@@ -643,6 +658,7 @@ export class BulmaIsFlexTabletDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-desktop]'
 })
 export class BulmaIsFlexDesktopDirective implements OnChanges, OnInit {
@@ -686,6 +702,7 @@ export class BulmaIsFlexDesktopDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-widescreen]'
 })
 export class BulmaIsFlexWidescreenDirective implements OnChanges, OnInit {
@@ -729,6 +746,7 @@ export class BulmaIsFlexWidescreenDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-flex-fullhd]'
 })
 export class BulmaIsFlexFullhdDirective implements OnChanges, OnInit {
@@ -770,6 +788,7 @@ export class BulmaIsFlexFullhdDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-mobile]'
 })
 export class BulmaIsInlineMobileDirective implements OnChanges, OnInit {
@@ -813,6 +832,7 @@ export class BulmaIsInlineMobileDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-tablet-only]'
 })
 export class BulmaIsInlineTabletOnlyDirective implements OnChanges, OnInit {
@@ -856,6 +876,7 @@ export class BulmaIsInlineTabletOnlyDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-desktop-only]'
 })
 export class BulmaIsInlineDesktopOnlyDirective implements OnChanges, OnInit {
@@ -899,6 +920,7 @@ export class BulmaIsInlineDesktopOnlyDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-widescreen-only]'
 })
 export class BulmaIsInlineWidescreenOnlyDirective implements OnChanges, OnInit {
@@ -946,6 +968,7 @@ export class BulmaIsInlineWidescreenOnlyDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-touch]'
 })
 export class BulmaIsInlineTouchDirective implements OnChanges, OnInit {
@@ -989,6 +1012,7 @@ export class BulmaIsInlineTouchDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-tablet]'
 })
 export class BulmaIsInlineTabletDirective implements OnChanges, OnInit {
@@ -1032,6 +1056,7 @@ export class BulmaIsInlineTabletDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-desktop]'
 })
 export class BulmaIsInlineDesktopDirective implements OnChanges, OnInit {
@@ -1075,6 +1100,7 @@ export class BulmaIsInlineDesktopDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-widescreen]'
 })
 export class BulmaIsInlineWidescreenDirective implements OnChanges, OnInit {
@@ -1118,6 +1144,7 @@ export class BulmaIsInlineWidescreenDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-fullhd]'
 })
 export class BulmaIsInlineFullhdDirective implements OnChanges, OnInit {
@@ -1161,6 +1188,7 @@ export class BulmaIsInlineFullhdDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-block-mobile]'
 })
 export class BulmaIsInlineBlockMobileDirective implements OnChanges, OnInit {
@@ -1204,6 +1232,7 @@ export class BulmaIsInlineBlockMobileDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-block-tablet-only]'
 })
 export class BulmaIsInlineBlockTabletOnlyDirective
@@ -1257,6 +1286,7 @@ export class BulmaIsInlineBlockTabletOnlyDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-block-desktop-only]'
 })
 export class BulmaIsInlineBlockDesktopOnlyDirective
@@ -1309,6 +1339,7 @@ export class BulmaIsInlineBlockDesktopOnlyDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-block-widescreen-only]'
 })
 export class BulmaIsInlineBlockWidescreenOnlyDirective
@@ -1361,6 +1392,7 @@ export class BulmaIsInlineBlockWidescreenOnlyDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-block-touch]'
 })
 export class BulmaIsInlineBlockTouchDirective implements OnChanges, OnInit {
@@ -1404,6 +1436,7 @@ export class BulmaIsInlineBlockTouchDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-block-tablet]'
 })
 export class BulmaIsInlineBlockTabletDirective implements OnChanges, OnInit {
@@ -1447,6 +1480,7 @@ export class BulmaIsInlineBlockTabletDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-block-desktop]'
 })
 export class BulmaIsInlineBlockDesktopDirective implements OnChanges, OnInit {
@@ -1490,6 +1524,7 @@ export class BulmaIsInlineBlockDesktopDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-block-widescreen]'
 })
 export class BulmaIsInlineBlockWidescreenDirective
@@ -1539,6 +1574,7 @@ export class BulmaIsInlineBlockWidescreenDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-block-fullhd]'
 })
 export class BulmaIsInlineBlockFullhdDirective implements OnChanges, OnInit {
@@ -1582,6 +1618,7 @@ export class BulmaIsInlineBlockFullhdDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-flex-mobile]'
 })
 export class BulmaIsInlineFlexMobileDirective implements OnChanges, OnInit {
@@ -1625,6 +1662,7 @@ export class BulmaIsInlineFlexMobileDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-flex-tablet-only]'
 })
 export class BulmaIsInlineFlexTabletOnlyDirective implements OnChanges, OnInit {
@@ -1672,6 +1710,7 @@ export class BulmaIsInlineFlexTabletOnlyDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-flex-desktop-only]'
 })
 export class BulmaIsInlineFlexDesktopOnlyDirective
@@ -1725,6 +1764,7 @@ export class BulmaIsInlineFlexDesktopOnlyDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-flex-widescreen-only]'
 })
 export class BulmaIsInlineFlexWidescreenOnlyDirective
@@ -1777,6 +1817,7 @@ export class BulmaIsInlineFlexWidescreenOnlyDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-flex-touch]'
 })
 export class BulmaIsInlineFlexTouchDirective implements OnChanges, OnInit {
@@ -1820,6 +1861,7 @@ export class BulmaIsInlineFlexTouchDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-flex-tablet]'
 })
 export class BulmaIsInlineFlexTabletDirective implements OnChanges, OnInit {
@@ -1863,6 +1905,7 @@ export class BulmaIsInlineFlexTabletDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-flex-desktop]'
 })
 export class BulmaIsInlineFlexDesktopDirective implements OnChanges, OnInit {
@@ -1906,6 +1949,7 @@ export class BulmaIsInlineFlexDesktopDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-flex-widescreen]'
 })
 export class BulmaIsInlineFlexWidescreenDirective implements OnChanges, OnInit {
@@ -1953,6 +1997,7 @@ export class BulmaIsInlineFlexWidescreenDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-inline-flex-fullhd]'
 })
 export class BulmaIsInlineFlexFullhdDirective implements OnChanges, OnInit {

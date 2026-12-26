@@ -15,6 +15,7 @@ import { By } from '@angular/platform-browser';
 describe('FlexGrow Directives', () => {
   describe('BulmaIsFlexGrow0Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-grow-0 id="test1"></div>
         <div [bu-is-flex-grow-0]="true" id="test2"></div>
@@ -72,6 +73,7 @@ describe('FlexGrow Directives', () => {
 
   describe('BulmaIsFlexGrow1Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-grow-1 id="test1"></div>
         <div [bu-is-flex-grow-1]="true" id="test2"></div>
@@ -129,6 +131,7 @@ describe('FlexGrow Directives', () => {
 
   describe('BulmaIsFlexGrow2Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-grow-2 id="test1"></div>
         <div [bu-is-flex-grow-2]="true" id="test2"></div>
@@ -186,6 +189,7 @@ describe('FlexGrow Directives', () => {
 
   describe('BulmaIsFlexGrow3Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-grow-3 id="test1"></div>
         <div [bu-is-flex-grow-3]="true" id="test2"></div>
@@ -243,6 +247,7 @@ describe('FlexGrow Directives', () => {
 
   describe('BulmaIsFlexGrow4Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-grow-4 id="test1"></div>
         <div [bu-is-flex-grow-4]="true" id="test2"></div>
@@ -300,6 +305,7 @@ describe('FlexGrow Directives', () => {
 
   describe('BulmaIsFlexGrow5Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-grow-5 id="test1"></div>
         <div [bu-is-flex-grow-5]="true" id="test2"></div>

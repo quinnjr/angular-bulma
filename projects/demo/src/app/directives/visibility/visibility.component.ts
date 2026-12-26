@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'app-visibility',
   templateUrl: './visibility.component.html',
   styleUrls: ['./visibility.component.scss']

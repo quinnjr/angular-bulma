@@ -51,6 +51,7 @@ import { By } from '@angular/platform-browser';
 describe('ResponsiveSize Directives', () => {
   describe('BulmaIsSize1MobileDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-1-mobile id="test1"></div>
         <div [bu-is-size-1-mobile]="true" id="test2"></div>
@@ -108,6 +109,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize1TouchDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-1-touch id="test1"></div>
         <div [bu-is-size-1-touch]="true" id="test2"></div>
@@ -165,6 +167,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize1TabletDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-1-tablet id="test1"></div>
         <div [bu-is-size-1-tablet]="true" id="test2"></div>
@@ -222,6 +225,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize1DesktopDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-1-desktop id="test1"></div>
         <div [bu-is-size-1-desktop]="true" id="test2"></div>
@@ -279,6 +283,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize1WidescreenDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-1-widescreen id="test1"></div>
         <div [bu-is-size-1-widescreen]="true" id="test2"></div>
@@ -336,6 +341,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize1FullhdDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-1-fullhd id="test1"></div>
         <div [bu-is-size-1-fullhd]="true" id="test2"></div>
@@ -393,6 +399,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize2MobileDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-2-mobile id="test1"></div>
         <div [bu-is-size-2-mobile]="true" id="test2"></div>
@@ -450,6 +457,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize2TouchDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-2-touch id="test1"></div>
         <div [bu-is-size-2-touch]="true" id="test2"></div>
@@ -507,6 +515,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize2TabletDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-2-tablet id="test1"></div>
         <div [bu-is-size-2-tablet]="true" id="test2"></div>
@@ -564,6 +573,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize2DesktopDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-2-desktop id="test1"></div>
         <div [bu-is-size-2-desktop]="true" id="test2"></div>
@@ -621,6 +631,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize2WidescreenDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-2-widescreen id="test1"></div>
         <div [bu-is-size-2-widescreen]="true" id="test2"></div>
@@ -678,6 +689,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize2FullhdDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-2-fullhd id="test1"></div>
         <div [bu-is-size-2-fullhd]="true" id="test2"></div>
@@ -735,6 +747,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize3MobileDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-3-mobile id="test1"></div>
         <div [bu-is-size-3-mobile]="true" id="test2"></div>
@@ -792,6 +805,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize3TouchDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-3-touch id="test1"></div>
         <div [bu-is-size-3-touch]="true" id="test2"></div>
@@ -849,6 +863,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize3TabletDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-3-tablet id="test1"></div>
         <div [bu-is-size-3-tablet]="true" id="test2"></div>
@@ -906,6 +921,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize3DesktopDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-3-desktop id="test1"></div>
         <div [bu-is-size-3-desktop]="true" id="test2"></div>
@@ -963,6 +979,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize3WidescreenDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-3-widescreen id="test1"></div>
         <div [bu-is-size-3-widescreen]="true" id="test2"></div>
@@ -1020,6 +1037,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize3FullhdDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-3-fullhd id="test1"></div>
         <div [bu-is-size-3-fullhd]="true" id="test2"></div>
@@ -1077,6 +1095,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize4MobileDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-4-mobile id="test1"></div>
         <div [bu-is-size-4-mobile]="true" id="test2"></div>
@@ -1134,6 +1153,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize4TouchDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-4-touch id="test1"></div>
         <div [bu-is-size-4-touch]="true" id="test2"></div>
@@ -1191,6 +1211,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize4TabletDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-4-tablet id="test1"></div>
         <div [bu-is-size-4-tablet]="true" id="test2"></div>
@@ -1248,6 +1269,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize4DesktopDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-4-desktop id="test1"></div>
         <div [bu-is-size-4-desktop]="true" id="test2"></div>
@@ -1305,6 +1327,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize4WidescreenDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-4-widescreen id="test1"></div>
         <div [bu-is-size-4-widescreen]="true" id="test2"></div>
@@ -1362,6 +1385,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize4FullhdDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-4-fullhd id="test1"></div>
         <div [bu-is-size-4-fullhd]="true" id="test2"></div>
@@ -1419,6 +1443,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize5MobileDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-5-mobile id="test1"></div>
         <div [bu-is-size-5-mobile]="true" id="test2"></div>
@@ -1476,6 +1501,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize5TouchDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-5-touch id="test1"></div>
         <div [bu-is-size-5-touch]="true" id="test2"></div>
@@ -1533,6 +1559,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize5TabletDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-5-tablet id="test1"></div>
         <div [bu-is-size-5-tablet]="true" id="test2"></div>
@@ -1590,6 +1617,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize5DesktopDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-5-desktop id="test1"></div>
         <div [bu-is-size-5-desktop]="true" id="test2"></div>
@@ -1647,6 +1675,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize5WidescreenDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-5-widescreen id="test1"></div>
         <div [bu-is-size-5-widescreen]="true" id="test2"></div>
@@ -1704,6 +1733,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize5FullhdDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-5-fullhd id="test1"></div>
         <div [bu-is-size-5-fullhd]="true" id="test2"></div>
@@ -1761,6 +1791,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize6MobileDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-6-mobile id="test1"></div>
         <div [bu-is-size-6-mobile]="true" id="test2"></div>
@@ -1818,6 +1849,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize6TouchDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-6-touch id="test1"></div>
         <div [bu-is-size-6-touch]="true" id="test2"></div>
@@ -1875,6 +1907,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize6TabletDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-6-tablet id="test1"></div>
         <div [bu-is-size-6-tablet]="true" id="test2"></div>
@@ -1932,6 +1965,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize6DesktopDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-6-desktop id="test1"></div>
         <div [bu-is-size-6-desktop]="true" id="test2"></div>
@@ -1989,6 +2023,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize6WidescreenDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-6-widescreen id="test1"></div>
         <div [bu-is-size-6-widescreen]="true" id="test2"></div>
@@ -2046,6 +2081,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize6FullhdDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-6-fullhd id="test1"></div>
         <div [bu-is-size-6-fullhd]="true" id="test2"></div>
@@ -2103,6 +2139,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize7MobileDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-7-mobile id="test1"></div>
         <div [bu-is-size-7-mobile]="true" id="test2"></div>
@@ -2160,6 +2197,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize7TouchDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-7-touch id="test1"></div>
         <div [bu-is-size-7-touch]="true" id="test2"></div>
@@ -2217,6 +2255,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize7TabletDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-7-tablet id="test1"></div>
         <div [bu-is-size-7-tablet]="true" id="test2"></div>
@@ -2274,6 +2313,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize7DesktopDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-7-desktop id="test1"></div>
         <div [bu-is-size-7-desktop]="true" id="test2"></div>
@@ -2331,6 +2371,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize7WidescreenDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-7-widescreen id="test1"></div>
         <div [bu-is-size-7-widescreen]="true" id="test2"></div>
@@ -2388,6 +2429,7 @@ describe('ResponsiveSize Directives', () => {
 
   describe('BulmaIsSize7FullhdDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-7-fullhd id="test1"></div>
         <div [bu-is-size-7-fullhd]="true" id="test2"></div>

@@ -45,6 +45,7 @@ import { By } from '@angular/platform-browser';
 describe('ResponsiveAlignment Directives', () => {
   describe('BulmaHasTextCenteredMobileDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-centered-mobile id="test1"></div>
         <div [bu-has-text-centered-mobile]="true" id="test2"></div>
@@ -102,6 +103,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextCenteredTouchDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-centered-touch id="test1"></div>
         <div [bu-has-text-centered-touch]="true" id="test2"></div>
@@ -159,6 +161,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextCenteredTabletOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-centered-tablet-only id="test1"></div>
         <div [bu-has-text-centered-tablet-only]="true" id="test2"></div>
@@ -229,6 +232,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextCenteredTabletDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-centered-tablet id="test1"></div>
         <div [bu-has-text-centered-tablet]="true" id="test2"></div>
@@ -286,6 +290,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextCenteredDesktopOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-centered-desktop-only id="test1"></div>
         <div [bu-has-text-centered-desktop-only]="true" id="test2"></div>
@@ -359,6 +364,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextCenteredDesktopDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-centered-desktop id="test1"></div>
         <div [bu-has-text-centered-desktop]="true" id="test2"></div>
@@ -422,6 +428,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextCenteredWidescreenOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-centered-widescreen-only id="test1"></div>
         <div [bu-has-text-centered-widescreen-only]="true" id="test2"></div>
@@ -498,6 +505,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextCenteredWidescreenDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-centered-widescreen id="test1"></div>
         <div [bu-has-text-centered-widescreen]="true" id="test2"></div>
@@ -565,6 +573,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextCenteredFullhdDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-centered-fullhd id="test1"></div>
         <div [bu-has-text-centered-fullhd]="true" id="test2"></div>
@@ -622,6 +631,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextJustifiedMobileDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-justified-mobile id="test1"></div>
         <div [bu-has-text-justified-mobile]="true" id="test2"></div>
@@ -685,6 +695,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextJustifiedTouchDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-justified-touch id="test1"></div>
         <div [bu-has-text-justified-touch]="true" id="test2"></div>
@@ -742,6 +753,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextJustifiedTabletOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-justified-tablet-only id="test1"></div>
         <div [bu-has-text-justified-tablet-only]="true" id="test2"></div>
@@ -815,6 +827,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextJustifiedTabletDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-justified-tablet id="test1"></div>
         <div [bu-has-text-justified-tablet]="true" id="test2"></div>
@@ -878,6 +891,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextJustifiedDesktopOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-justified-desktop-only id="test1"></div>
         <div [bu-has-text-justified-desktop-only]="true" id="test2"></div>
@@ -954,6 +968,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextJustifiedDesktopDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-justified-desktop id="test1"></div>
         <div [bu-has-text-justified-desktop]="true" id="test2"></div>
@@ -1021,6 +1036,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextJustifiedWidescreenOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-justified-widescreen-only id="test1"></div>
         <div [bu-has-text-justified-widescreen-only]="true" id="test2"></div>
@@ -1097,6 +1113,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextJustifiedWidescreenDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-justified-widescreen id="test1"></div>
         <div [bu-has-text-justified-widescreen]="true" id="test2"></div>
@@ -1167,6 +1184,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextJustifiedFullhdDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-justified-fullhd id="test1"></div>
         <div [bu-has-text-justified-fullhd]="true" id="test2"></div>
@@ -1230,6 +1248,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextLeftMobileDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-left-mobile id="test1"></div>
         <div [bu-has-text-left-mobile]="true" id="test2"></div>
@@ -1287,6 +1306,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextLeftTouchDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-left-touch id="test1"></div>
         <div [bu-has-text-left-touch]="true" id="test2"></div>
@@ -1344,6 +1364,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextLeftTabletOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-left-tablet-only id="test1"></div>
         <div [bu-has-text-left-tablet-only]="true" id="test2"></div>
@@ -1407,6 +1428,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextLeftTabletDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-left-tablet id="test1"></div>
         <div [bu-has-text-left-tablet]="true" id="test2"></div>
@@ -1464,6 +1486,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextLeftDesktopOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-left-desktop-only id="test1"></div>
         <div [bu-has-text-left-desktop-only]="true" id="test2"></div>
@@ -1531,6 +1554,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextLeftDesktopDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-left-desktop id="test1"></div>
         <div [bu-has-text-left-desktop]="true" id="test2"></div>
@@ -1588,6 +1612,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextLeftWidescreenOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-left-widescreen-only id="test1"></div>
         <div [bu-has-text-left-widescreen-only]="true" id="test2"></div>
@@ -1658,6 +1683,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextLeftWidescreenDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-left-widescreen id="test1"></div>
         <div [bu-has-text-left-widescreen]="true" id="test2"></div>
@@ -1715,6 +1741,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextLeftFullhdDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-left-fullhd id="test1"></div>
         <div [bu-has-text-left-fullhd]="true" id="test2"></div>
@@ -1772,6 +1799,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextRightMobileDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-right-mobile id="test1"></div>
         <div [bu-has-text-right-mobile]="true" id="test2"></div>
@@ -1829,6 +1857,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextRightTouchDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-right-touch id="test1"></div>
         <div [bu-has-text-right-touch]="true" id="test2"></div>
@@ -1886,6 +1915,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextRightTabletOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-right-tablet-only id="test1"></div>
         <div [bu-has-text-right-tablet-only]="true" id="test2"></div>
@@ -1953,6 +1983,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextRightTabletDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-right-tablet id="test1"></div>
         <div [bu-has-text-right-tablet]="true" id="test2"></div>
@@ -2010,6 +2041,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextRightDesktopOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-right-desktop-only id="test1"></div>
         <div [bu-has-text-right-desktop-only]="true" id="test2"></div>
@@ -2077,6 +2109,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextRightDesktopDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-right-desktop id="test1"></div>
         <div [bu-has-text-right-desktop]="true" id="test2"></div>
@@ -2134,6 +2167,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextRightWidescreenOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-right-widescreen-only id="test1"></div>
         <div [bu-has-text-right-widescreen-only]="true" id="test2"></div>
@@ -2207,6 +2241,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextRightWidescreenDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-right-widescreen id="test1"></div>
         <div [bu-has-text-right-widescreen]="true" id="test2"></div>
@@ -2270,6 +2305,7 @@ describe('ResponsiveAlignment Directives', () => {
 
   describe('BulmaHasTextRightFullhdDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-right-fullhd id="test1"></div>
         <div [bu-has-text-right-fullhd]="true" id="test2"></div>

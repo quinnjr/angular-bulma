@@ -26,7 +26,10 @@ import { BulmaCarouselItem } from './carousel-item';
 /**
  * Marks an `<ng-template>` inside `<bu-carousel>` as one slide.
  */
-@Directive({ selector: 'ng-template[buCarouselSlide]' })
+@Directive({
+  standalone: false,
+  selector: 'ng-template[buCarouselSlide]'
+})
 export class BulmaCarouselSlideDirective {
   @Input() public id = new BulmaCarouselItem().id;
 
@@ -34,6 +37,7 @@ export class BulmaCarouselSlideDirective {
 }
 
 @Component({
+  standalone: false,
   selector: 'bu-carousel',
   changeDetection: ChangeDetectionStrategy.OnPush,
   encapsulation: ViewEncapsulation.None,

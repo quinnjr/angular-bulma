@@ -54,6 +54,7 @@ import { By } from '@angular/platform-browser';
 describe('ShowResponsive Directives', () => {
   describe('BulmaIsBlockMobileDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-block-mobile id="test1"></div>
         <div [bu-is-block-mobile]="true" id="test2"></div>
@@ -111,6 +112,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsBlockTabletOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-block-tablet-only id="test1"></div>
         <div [bu-is-block-tablet-only]="true" id="test2"></div>
@@ -168,6 +170,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsBlockDesktopOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-block-desktop-only id="test1"></div>
         <div [bu-is-block-desktop-only]="true" id="test2"></div>
@@ -225,6 +228,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsBlockWidescreenOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-block-widescreen-only id="test1"></div>
         <div [bu-is-block-widescreen-only]="true" id="test2"></div>
@@ -282,6 +286,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsBlockTouchDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-block-touch id="test1"></div>
         <div [bu-is-block-touch]="true" id="test2"></div>
@@ -339,6 +344,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsBlockTabletDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-block-tablet id="test1"></div>
         <div [bu-is-block-tablet]="true" id="test2"></div>
@@ -396,6 +402,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsBlockDesktopDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-block-desktop id="test1"></div>
         <div [bu-is-block-desktop]="true" id="test2"></div>
@@ -453,6 +460,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsBlockWidescreenDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-block-widescreen id="test1"></div>
         <div [bu-is-block-widescreen]="true" id="test2"></div>
@@ -510,6 +518,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsBlockFullhdDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-block-fullhd id="test1"></div>
         <div [bu-is-block-fullhd]="true" id="test2"></div>
@@ -567,6 +576,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsFlexMobileDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-mobile id="test1"></div>
         <div [bu-is-flex-mobile]="true" id="test2"></div>
@@ -624,6 +634,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsFlexTabletOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-tablet-only id="test1"></div>
         <div [bu-is-flex-tablet-only]="true" id="test2"></div>
@@ -681,6 +692,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsFlexDesktopOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-desktop-only id="test1"></div>
         <div [bu-is-flex-desktop-only]="true" id="test2"></div>
@@ -738,6 +750,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsFlexWidescreenOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-widescreen-only id="test1"></div>
         <div [bu-is-flex-widescreen-only]="true" id="test2"></div>
@@ -795,6 +808,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsFlexTouchDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-touch id="test1"></div>
         <div [bu-is-flex-touch]="true" id="test2"></div>
@@ -852,6 +866,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsFlexTabletDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-tablet id="test1"></div>
         <div [bu-is-flex-tablet]="true" id="test2"></div>
@@ -909,6 +924,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsFlexDesktopDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-desktop id="test1"></div>
         <div [bu-is-flex-desktop]="true" id="test2"></div>
@@ -966,6 +982,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsFlexWidescreenDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-widescreen id="test1"></div>
         <div [bu-is-flex-widescreen]="true" id="test2"></div>
@@ -1023,6 +1040,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsFlexFullhdDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-fullhd id="test1"></div>
         <div [bu-is-flex-fullhd]="true" id="test2"></div>
@@ -1080,6 +1098,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineMobileDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-mobile id="test1"></div>
         <div [bu-is-inline-mobile]="true" id="test2"></div>
@@ -1137,6 +1156,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineTabletOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-tablet-only id="test1"></div>
         <div [bu-is-inline-tablet-only]="true" id="test2"></div>
@@ -1194,6 +1214,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineDesktopOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-desktop-only id="test1"></div>
         <div [bu-is-inline-desktop-only]="true" id="test2"></div>
@@ -1251,6 +1272,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineWidescreenOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-widescreen-only id="test1"></div>
         <div [bu-is-inline-widescreen-only]="true" id="test2"></div>
@@ -1314,6 +1336,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineTouchDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-touch id="test1"></div>
         <div [bu-is-inline-touch]="true" id="test2"></div>
@@ -1371,6 +1394,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineTabletDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-tablet id="test1"></div>
         <div [bu-is-inline-tablet]="true" id="test2"></div>
@@ -1428,6 +1452,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineDesktopDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-desktop id="test1"></div>
         <div [bu-is-inline-desktop]="true" id="test2"></div>
@@ -1485,6 +1510,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineWidescreenDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-widescreen id="test1"></div>
         <div [bu-is-inline-widescreen]="true" id="test2"></div>
@@ -1542,6 +1568,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineFullhdDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-fullhd id="test1"></div>
         <div [bu-is-inline-fullhd]="true" id="test2"></div>
@@ -1599,6 +1626,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineBlockMobileDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-block-mobile id="test1"></div>
         <div [bu-is-inline-block-mobile]="true" id="test2"></div>
@@ -1656,6 +1684,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineBlockTabletOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-block-tablet-only id="test1"></div>
         <div [bu-is-inline-block-tablet-only]="true" id="test2"></div>
@@ -1723,6 +1752,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineBlockDesktopOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-block-desktop-only id="test1"></div>
         <div [bu-is-inline-block-desktop-only]="true" id="test2"></div>
@@ -1790,6 +1820,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineBlockWidescreenOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-block-widescreen-only id="test1"></div>
         <div [bu-is-inline-block-widescreen-only]="true" id="test2"></div>
@@ -1866,6 +1897,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineBlockTouchDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-block-touch id="test1"></div>
         <div [bu-is-inline-block-touch]="true" id="test2"></div>
@@ -1923,6 +1955,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineBlockTabletDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-block-tablet id="test1"></div>
         <div [bu-is-inline-block-tablet]="true" id="test2"></div>
@@ -1980,6 +2013,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineBlockDesktopDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-block-desktop id="test1"></div>
         <div [bu-is-inline-block-desktop]="true" id="test2"></div>
@@ -2037,6 +2071,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineBlockWidescreenDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-block-widescreen id="test1"></div>
         <div [bu-is-inline-block-widescreen]="true" id="test2"></div>
@@ -2104,6 +2139,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineBlockFullhdDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-block-fullhd id="test1"></div>
         <div [bu-is-inline-block-fullhd]="true" id="test2"></div>
@@ -2161,6 +2197,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineFlexMobileDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-flex-mobile id="test1"></div>
         <div [bu-is-inline-flex-mobile]="true" id="test2"></div>
@@ -2218,6 +2255,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineFlexTabletOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-flex-tablet-only id="test1"></div>
         <div [bu-is-inline-flex-tablet-only]="true" id="test2"></div>
@@ -2285,6 +2323,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineFlexDesktopOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-flex-desktop-only id="test1"></div>
         <div [bu-is-inline-flex-desktop-only]="true" id="test2"></div>
@@ -2352,6 +2391,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineFlexWidescreenOnlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-flex-widescreen-only id="test1"></div>
         <div [bu-is-inline-flex-widescreen-only]="true" id="test2"></div>
@@ -2425,6 +2465,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineFlexTouchDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-flex-touch id="test1"></div>
         <div [bu-is-inline-flex-touch]="true" id="test2"></div>
@@ -2482,6 +2523,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineFlexTabletDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-flex-tablet id="test1"></div>
         <div [bu-is-inline-flex-tablet]="true" id="test2"></div>
@@ -2539,6 +2581,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineFlexDesktopDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-flex-desktop id="test1"></div>
         <div [bu-is-inline-flex-desktop]="true" id="test2"></div>
@@ -2596,6 +2639,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineFlexWidescreenDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-flex-widescreen id="test1"></div>
         <div [bu-is-inline-flex-widescreen]="true" id="test2"></div>
@@ -2659,6 +2703,7 @@ describe('ShowResponsive Directives', () => {
 
   describe('BulmaIsInlineFlexFullhdDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-flex-fullhd id="test1"></div>
         <div [bu-is-inline-flex-fullhd]="true" id="test2"></div>

@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-pr-0]'
 })
 export class BulmaPr0Directive implements OnChanges, OnInit {
@@ -43,6 +44,7 @@ export class BulmaPr0Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-pr-1]'
 })
 export class BulmaPr1Directive implements OnChanges, OnInit {
@@ -84,6 +86,7 @@ export class BulmaPr1Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-pr-2]'
 })
 export class BulmaPr2Directive implements OnChanges, OnInit {
@@ -125,6 +128,7 @@ export class BulmaPr2Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-pr-3]'
 })
 export class BulmaPr3Directive implements OnChanges, OnInit {
@@ -166,6 +170,7 @@ export class BulmaPr3Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-pr-4]'
 })
 export class BulmaPr4Directive implements OnChanges, OnInit {
@@ -207,6 +212,7 @@ export class BulmaPr4Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-pr-5]'
 })
 export class BulmaPr5Directive implements OnChanges, OnInit {
@@ -248,6 +254,7 @@ export class BulmaPr5Directive implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-pr-6]'
 })
 export class BulmaPr6Directive implements OnChanges, OnInit {

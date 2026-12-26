@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-centered-mobile]'
 })
 export class BulmaHasTextCenteredMobileDirective implements OnChanges, OnInit {
@@ -49,6 +50,7 @@ export class BulmaHasTextCenteredMobileDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-centered-touch]'
 })
 export class BulmaHasTextCenteredTouchDirective implements OnChanges, OnInit {
@@ -92,6 +94,7 @@ export class BulmaHasTextCenteredTouchDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-centered-tablet-only]'
 })
 export class BulmaHasTextCenteredTabletOnlyDirective
@@ -144,6 +147,7 @@ export class BulmaHasTextCenteredTabletOnlyDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-centered-tablet]'
 })
 export class BulmaHasTextCenteredTabletDirective implements OnChanges, OnInit {
@@ -191,6 +195,7 @@ export class BulmaHasTextCenteredTabletDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-centered-desktop-only]'
 })
 export class BulmaHasTextCenteredDesktopOnlyDirective
@@ -243,6 +248,7 @@ export class BulmaHasTextCenteredDesktopOnlyDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-centered-desktop]'
 })
 export class BulmaHasTextCenteredDesktopDirective implements OnChanges, OnInit {
@@ -290,6 +296,7 @@ export class BulmaHasTextCenteredDesktopDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-centered-widescreen-only]'
 })
 export class BulmaHasTextCenteredWidescreenOnlyDirective
@@ -342,6 +349,7 @@ export class BulmaHasTextCenteredWidescreenOnlyDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-centered-widescreen]'
 })
 export class BulmaHasTextCenteredWidescreenDirective
@@ -394,6 +402,7 @@ export class BulmaHasTextCenteredWidescreenDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-centered-fullhd]'
 })
 export class BulmaHasTextCenteredFullhdDirective implements OnChanges, OnInit {
@@ -441,6 +450,7 @@ export class BulmaHasTextCenteredFullhdDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-justified-mobile]'
 })
 export class BulmaHasTextJustifiedMobileDirective implements OnChanges, OnInit {
@@ -488,6 +498,7 @@ export class BulmaHasTextJustifiedMobileDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-justified-touch]'
 })
 export class BulmaHasTextJustifiedTouchDirective implements OnChanges, OnInit {
@@ -535,6 +546,7 @@ export class BulmaHasTextJustifiedTouchDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-justified-tablet-only]'
 })
 export class BulmaHasTextJustifiedTabletOnlyDirective
@@ -587,6 +599,7 @@ export class BulmaHasTextJustifiedTabletOnlyDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-justified-tablet]'
 })
 export class BulmaHasTextJustifiedTabletDirective implements OnChanges, OnInit {
@@ -634,6 +647,7 @@ export class BulmaHasTextJustifiedTabletDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-justified-desktop-only]'
 })
 export class BulmaHasTextJustifiedDesktopOnlyDirective
@@ -686,6 +700,7 @@ export class BulmaHasTextJustifiedDesktopOnlyDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-justified-desktop]'
 })
 export class BulmaHasTextJustifiedDesktopDirective
@@ -735,6 +750,7 @@ export class BulmaHasTextJustifiedDesktopDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-justified-widescreen-only]'
 })
 export class BulmaHasTextJustifiedWidescreenOnlyDirective
@@ -787,6 +803,7 @@ export class BulmaHasTextJustifiedWidescreenOnlyDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-justified-widescreen]'
 })
 export class BulmaHasTextJustifiedWidescreenDirective
@@ -839,6 +856,7 @@ export class BulmaHasTextJustifiedWidescreenDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-justified-fullhd]'
 })
 export class BulmaHasTextJustifiedFullhdDirective implements OnChanges, OnInit {
@@ -886,6 +904,7 @@ export class BulmaHasTextJustifiedFullhdDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-left-mobile]'
 })
 export class BulmaHasTextLeftMobileDirective implements OnChanges, OnInit {
@@ -929,6 +948,7 @@ export class BulmaHasTextLeftMobileDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-left-touch]'
 })
 export class BulmaHasTextLeftTouchDirective implements OnChanges, OnInit {
@@ -972,6 +992,7 @@ export class BulmaHasTextLeftTouchDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-left-tablet-only]'
 })
 export class BulmaHasTextLeftTabletOnlyDirective implements OnChanges, OnInit {
@@ -1019,6 +1040,7 @@ export class BulmaHasTextLeftTabletOnlyDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-left-tablet]'
 })
 export class BulmaHasTextLeftTabletDirective implements OnChanges, OnInit {
@@ -1062,6 +1084,7 @@ export class BulmaHasTextLeftTabletDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-left-desktop-only]'
 })
 export class BulmaHasTextLeftDesktopOnlyDirective implements OnChanges, OnInit {
@@ -1109,6 +1132,7 @@ export class BulmaHasTextLeftDesktopOnlyDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-left-desktop]'
 })
 export class BulmaHasTextLeftDesktopDirective implements OnChanges, OnInit {
@@ -1152,6 +1176,7 @@ export class BulmaHasTextLeftDesktopDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-left-widescreen-only]'
 })
 export class BulmaHasTextLeftWidescreenOnlyDirective
@@ -1204,6 +1229,7 @@ export class BulmaHasTextLeftWidescreenOnlyDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-left-widescreen]'
 })
 export class BulmaHasTextLeftWidescreenDirective implements OnChanges, OnInit {
@@ -1251,6 +1277,7 @@ export class BulmaHasTextLeftWidescreenDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-left-fullhd]'
 })
 export class BulmaHasTextLeftFullhdDirective implements OnChanges, OnInit {
@@ -1294,6 +1321,7 @@ export class BulmaHasTextLeftFullhdDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-right-mobile]'
 })
 export class BulmaHasTextRightMobileDirective implements OnChanges, OnInit {
@@ -1337,6 +1365,7 @@ export class BulmaHasTextRightMobileDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-right-touch]'
 })
 export class BulmaHasTextRightTouchDirective implements OnChanges, OnInit {
@@ -1380,6 +1409,7 @@ export class BulmaHasTextRightTouchDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-right-tablet-only]'
 })
 export class BulmaHasTextRightTabletOnlyDirective implements OnChanges, OnInit {
@@ -1427,6 +1457,7 @@ export class BulmaHasTextRightTabletOnlyDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-right-tablet]'
 })
 export class BulmaHasTextRightTabletDirective implements OnChanges, OnInit {
@@ -1470,6 +1501,7 @@ export class BulmaHasTextRightTabletDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-right-desktop-only]'
 })
 export class BulmaHasTextRightDesktopOnlyDirective
@@ -1523,6 +1555,7 @@ export class BulmaHasTextRightDesktopOnlyDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-right-desktop]'
 })
 export class BulmaHasTextRightDesktopDirective implements OnChanges, OnInit {
@@ -1566,6 +1599,7 @@ export class BulmaHasTextRightDesktopDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-right-widescreen-only]'
 })
 export class BulmaHasTextRightWidescreenOnlyDirective
@@ -1618,6 +1652,7 @@ export class BulmaHasTextRightWidescreenOnlyDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-right-widescreen]'
 })
 export class BulmaHasTextRightWidescreenDirective implements OnChanges, OnInit {
@@ -1665,6 +1700,7 @@ export class BulmaHasTextRightWidescreenDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-right-fullhd]'
 })
 export class BulmaHasTextRightFullhdDirective implements OnChanges, OnInit {

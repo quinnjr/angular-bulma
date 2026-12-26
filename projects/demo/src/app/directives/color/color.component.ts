@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'app-color',
   templateUrl: './color.component.html',
   styleUrls: ['./color.component.scss']

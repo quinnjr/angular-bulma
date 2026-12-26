@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'app-flexbox',
   templateUrl: './flexbox.component.html',
   styleUrls: ['./flexbox.component.scss']

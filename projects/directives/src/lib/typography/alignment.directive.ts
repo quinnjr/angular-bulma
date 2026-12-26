@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-centered]'
 })
 export class BulmaHasTextCenteredDirective implements OnChanges, OnInit {
@@ -45,6 +46,7 @@ export class BulmaHasTextCenteredDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-justified]'
 })
 export class BulmaHasTextJustifiedDirective implements OnChanges, OnInit {
@@ -88,6 +90,7 @@ export class BulmaHasTextJustifiedDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-left]'
 })
 export class BulmaHasTextLeftDirective implements OnChanges, OnInit {
@@ -129,6 +132,7 @@ export class BulmaHasTextLeftDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-right]'
 })
 export class BulmaHasTextRightDirective implements OnChanges, OnInit {

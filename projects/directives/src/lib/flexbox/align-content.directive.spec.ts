@@ -19,6 +19,7 @@ import { By } from '@angular/platform-browser';
 describe('AlignContent Directives', () => {
   describe('BulmaIsAlignContentFlexStartDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-content-flex-start id="test1"></div>
         <div [bu-is-align-content-flex-start]="true" id="test2"></div>
@@ -86,6 +87,7 @@ describe('AlignContent Directives', () => {
 
   describe('BulmaIsAlignContentFlexEndDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-content-flex-end id="test1"></div>
         <div [bu-is-align-content-flex-end]="true" id="test2"></div>
@@ -149,6 +151,7 @@ describe('AlignContent Directives', () => {
 
   describe('BulmaIsAlignContentCenterDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-content-center id="test1"></div>
         <div [bu-is-align-content-center]="true" id="test2"></div>
@@ -206,6 +209,7 @@ describe('AlignContent Directives', () => {
 
   describe('BulmaIsAlignContentSpaceBetweenDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-content-space-between id="test1"></div>
         <div [bu-is-align-content-space-between]="true" id="test2"></div>
@@ -279,6 +283,7 @@ describe('AlignContent Directives', () => {
 
   describe('BulmaIsAlignContentSpaceAroundDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-content-space-around id="test1"></div>
         <div [bu-is-align-content-space-around]="true" id="test2"></div>
@@ -349,6 +354,7 @@ describe('AlignContent Directives', () => {
 
   describe('BulmaIsAlignContentSpaceEvenlyDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-content-space-evenly id="test1"></div>
         <div [bu-is-align-content-space-evenly]="true" id="test2"></div>
@@ -419,6 +425,7 @@ describe('AlignContent Directives', () => {
 
   describe('BulmaIsAlignContentStretchDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-content-stretch id="test1"></div>
         <div [bu-is-align-content-stretch]="true" id="test2"></div>
@@ -476,6 +483,7 @@ describe('AlignContent Directives', () => {
 
   describe('BulmaIsAlignContentStartDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-content-start id="test1"></div>
         <div [bu-is-align-content-start]="true" id="test2"></div>
@@ -533,6 +541,7 @@ describe('AlignContent Directives', () => {
 
   describe('BulmaIsAlignContentEndDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-content-end id="test1"></div>
         <div [bu-is-align-content-end]="true" id="test2"></div>
@@ -590,6 +599,7 @@ describe('AlignContent Directives', () => {
 
   describe('BulmaIsAlignContentBaselineDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-content-baseline id="test1"></div>
         <div [bu-is-align-content-baseline]="true" id="test2"></div>

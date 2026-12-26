@@ -13,6 +13,7 @@ import { By } from '@angular/platform-browser';
 describe('FlexDirection Directives', () => {
   describe('BulmaIsFlexDirectionRowDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-direction-row id="test1"></div>
         <div [bu-is-flex-direction-row]="true" id="test2"></div>
@@ -70,6 +71,7 @@ describe('FlexDirection Directives', () => {
 
   describe('BulmaIsFlexDirectionRowReverseDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-direction-row-reverse id="test1"></div>
         <div [bu-is-flex-direction-row-reverse]="true" id="test2"></div>
@@ -140,6 +142,7 @@ describe('FlexDirection Directives', () => {
 
   describe('BulmaIsFlexDirectionColumnDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-direction-column id="test1"></div>
         <div [bu-is-flex-direction-column]="true" id="test2"></div>
@@ -197,6 +200,7 @@ describe('FlexDirection Directives', () => {
 
   describe('BulmaIsFlexDirectionColumnReverseDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-direction-column-reverse id="test1"></div>
         <div [bu-is-flex-direction-column-reverse]="true" id="test2"></div>

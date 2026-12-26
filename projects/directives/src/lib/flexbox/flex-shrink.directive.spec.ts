@@ -15,6 +15,7 @@ import { By } from '@angular/platform-browser';
 describe('FlexShrink Directives', () => {
   describe('BulmaIsFlexShrink0Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-shrink-0 id="test1"></div>
         <div [bu-is-flex-shrink-0]="true" id="test2"></div>
@@ -72,6 +73,7 @@ describe('FlexShrink Directives', () => {
 
   describe('BulmaIsFlexShrink1Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-shrink-1 id="test1"></div>
         <div [bu-is-flex-shrink-1]="true" id="test2"></div>
@@ -129,6 +131,7 @@ describe('FlexShrink Directives', () => {
 
   describe('BulmaIsFlexShrink2Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-shrink-2 id="test1"></div>
         <div [bu-is-flex-shrink-2]="true" id="test2"></div>
@@ -186,6 +189,7 @@ describe('FlexShrink Directives', () => {
 
   describe('BulmaIsFlexShrink3Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-shrink-3 id="test1"></div>
         <div [bu-is-flex-shrink-3]="true" id="test2"></div>
@@ -243,6 +247,7 @@ describe('FlexShrink Directives', () => {
 
   describe('BulmaIsFlexShrink4Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-shrink-4 id="test1"></div>
         <div [bu-is-flex-shrink-4]="true" id="test2"></div>
@@ -300,6 +305,7 @@ describe('FlexShrink Directives', () => {
 
   describe('BulmaIsFlexShrink5Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex-shrink-5 id="test1"></div>
         <div [bu-is-flex-shrink-5]="true" id="test2"></div>

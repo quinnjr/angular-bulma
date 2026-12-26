@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 import { NavigationService } from '../../navigation.service';
 
 @Component({
+  standalone: false,
   selector: 'app-dropdown',
   templateUrl: './dropdown.component.html',
   styleUrls: ['./dropdown.component.scss']

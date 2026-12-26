@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-items-stretch]'
 })
 export class BulmaIsAlignItemsStretchDirective implements OnChanges, OnInit {
@@ -45,6 +46,7 @@ export class BulmaIsAlignItemsStretchDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-items-flex-start]'
 })
 export class BulmaIsAlignItemsFlexStartDirective implements OnChanges, OnInit {
@@ -92,6 +94,7 @@ export class BulmaIsAlignItemsFlexStartDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-items-flex-end]'
 })
 export class BulmaIsAlignItemsFlexEndDirective implements OnChanges, OnInit {
@@ -135,6 +138,7 @@ export class BulmaIsAlignItemsFlexEndDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-items-center]'
 })
 export class BulmaIsAlignItemsCenterDirective implements OnChanges, OnInit {
@@ -178,6 +182,7 @@ export class BulmaIsAlignItemsCenterDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-items-baseline]'
 })
 export class BulmaIsAlignItemsBaselineDirective implements OnChanges, OnInit {
@@ -221,6 +226,7 @@ export class BulmaIsAlignItemsBaselineDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-items-start]'
 })
 export class BulmaIsAlignItemsStartDirective implements OnChanges, OnInit {
@@ -264,6 +270,7 @@ export class BulmaIsAlignItemsStartDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-items-end]'
 })
 export class BulmaIsAlignItemsEndDirective implements OnChanges, OnInit {
@@ -307,6 +314,7 @@ export class BulmaIsAlignItemsEndDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-items-self-start]'
 })
 export class BulmaIsAlignItemsSelfStartDirective implements OnChanges, OnInit {
@@ -354,6 +362,7 @@ export class BulmaIsAlignItemsSelfStartDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-items-self-end]'
 })
 export class BulmaIsAlignItemsSelfEndDirective implements OnChanges, OnInit {

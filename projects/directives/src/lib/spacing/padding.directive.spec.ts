@@ -16,6 +16,7 @@ import { By } from '@angular/platform-browser';
 describe('Padding Directives', () => {
   describe('BulmaP0Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-p-0 id="test1"></div>
         <div [bu-p-0]="true" id="test2"></div>
@@ -73,6 +74,7 @@ describe('Padding Directives', () => {
 
   describe('BulmaP1Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-p-1 id="test1"></div>
         <div [bu-p-1]="true" id="test2"></div>
@@ -130,6 +132,7 @@ describe('Padding Directives', () => {
 
   describe('BulmaP2Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-p-2 id="test1"></div>
         <div [bu-p-2]="true" id="test2"></div>
@@ -187,6 +190,7 @@ describe('Padding Directives', () => {
 
   describe('BulmaP3Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-p-3 id="test1"></div>
         <div [bu-p-3]="true" id="test2"></div>
@@ -244,6 +248,7 @@ describe('Padding Directives', () => {
 
   describe('BulmaP4Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-p-4 id="test1"></div>
         <div [bu-p-4]="true" id="test2"></div>
@@ -301,6 +306,7 @@ describe('Padding Directives', () => {
 
   describe('BulmaP5Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-p-5 id="test1"></div>
         <div [bu-p-5]="true" id="test2"></div>
@@ -358,6 +364,7 @@ describe('Padding Directives', () => {
 
   describe('BulmaP6Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-p-6 id="test1"></div>
         <div [bu-p-6]="true" id="test2"></div>

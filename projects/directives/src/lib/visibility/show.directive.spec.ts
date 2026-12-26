@@ -14,6 +14,7 @@ import { By } from '@angular/platform-browser';
 describe('Show Directives', () => {
   describe('BulmaIsBlockDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-block id="test1"></div>
         <div [bu-is-block]="true" id="test2"></div>
@@ -71,6 +72,7 @@ describe('Show Directives', () => {
 
   describe('BulmaIsFlexDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-flex id="test1"></div>
         <div [bu-is-flex]="true" id="test2"></div>
@@ -128,6 +130,7 @@ describe('Show Directives', () => {
 
   describe('BulmaIsInlineDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline id="test1"></div>
         <div [bu-is-inline]="true" id="test2"></div>
@@ -185,6 +188,7 @@ describe('Show Directives', () => {
 
   describe('BulmaIsInlineBlockDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-block id="test1"></div>
         <div [bu-is-inline-block]="true" id="test2"></div>
@@ -242,6 +246,7 @@ describe('Show Directives', () => {
 
   describe('BulmaIsInlineFlexDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-inline-flex id="test1"></div>
         <div [bu-is-inline-flex]="true" id="test2"></div>

@@ -19,8 +19,7 @@
       "parser": "@typescript-eslint/parser",
       "extends": [
         "eslint:recommended",
-        "plugin:@angular-eslint/ng-cli-compat",
-        "plugin:@angular-eslint/ng-cli-compat--formatting-add-on",
+        "./.eslintrc.ng-cli-compat.json",
         "plugin:@angular-eslint/recommended",
         "plugin:@angular-eslint/template/process-inline-templates",
         "plugin:prettier/recommended",
@@ -41,7 +40,9 @@
         "rxjs/no-nested-subscribe": ["error"],
         "no-underscore-dangle": ["off"],
         "@typescript-eslint/member-ordering": ["off"],
-        "@angular-eslint/no-empty-lifecycle-method": ["warn"]
+        "@angular-eslint/no-empty-lifecycle-method": ["warn"],
+        "@angular-eslint/prefer-inject": ["off"],
+        "@angular-eslint/prefer-standalone": ["off"]
       }
     },
     {

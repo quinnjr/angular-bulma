@@ -2,6 +2,7 @@ import { Component, ContentChildren, Input, QueryList } from '@angular/core';
 import { BulmaBreadcrumbComponent } from './breadcrumb.component';
 
 @Component({
+  standalone: false,
   selector: 'bu-breadcrumbs',
   template: `
     <nav

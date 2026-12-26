@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-content-flex-start]'
 })
 export class BulmaIsAlignContentFlexStartDirective
@@ -55,6 +56,7 @@ export class BulmaIsAlignContentFlexStartDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-content-flex-end]'
 })
 export class BulmaIsAlignContentFlexEndDirective implements OnChanges, OnInit {
@@ -102,6 +104,7 @@ export class BulmaIsAlignContentFlexEndDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-content-center]'
 })
 export class BulmaIsAlignContentCenterDirective implements OnChanges, OnInit {
@@ -145,6 +148,7 @@ export class BulmaIsAlignContentCenterDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-content-space-between]'
 })
 export class BulmaIsAlignContentSpaceBetweenDirective
@@ -197,6 +201,7 @@ export class BulmaIsAlignContentSpaceBetweenDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-content-space-around]'
 })
 export class BulmaIsAlignContentSpaceAroundDirective
@@ -249,6 +254,7 @@ export class BulmaIsAlignContentSpaceAroundDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-content-space-evenly]'
 })
 export class BulmaIsAlignContentSpaceEvenlyDirective
@@ -301,6 +307,7 @@ export class BulmaIsAlignContentSpaceEvenlyDirective
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-content-stretch]'
 })
 export class BulmaIsAlignContentStretchDirective implements OnChanges, OnInit {
@@ -348,6 +355,7 @@ export class BulmaIsAlignContentStretchDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-content-start]'
 })
 export class BulmaIsAlignContentStartDirective implements OnChanges, OnInit {
@@ -391,6 +399,7 @@ export class BulmaIsAlignContentStartDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-content-end]'
 })
 export class BulmaIsAlignContentEndDirective implements OnChanges, OnInit {
@@ -434,6 +443,7 @@ export class BulmaIsAlignContentEndDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-content-baseline]'
 })
 export class BulmaIsAlignContentBaselineDirective implements OnChanges, OnInit {

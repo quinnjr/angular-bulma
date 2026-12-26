@@ -3,7 +3,9 @@
   "version": 1,
   "cli": {
     "packageManager": "pnpm",
-    "defaultCollection": "@angular-eslint/schematics",
+    "schematicCollections": [
+      "@angular-eslint/schematics"
+    ],
     "analytics": "b77d7146-099c-4d68-8166-e2031a84202d"
   },
   "newProjectRoot": "projects",
@@ -83,14 +85,14 @@
         "serve": {
           "builder": "@angular-builders/custom-webpack:dev-server",
           "options": {
-            "browserTarget": "demo:build"
+            "buildTarget": "demo:build"
           },
           "configurations": {
             "production": {
-              "browserTarget": "demo:build:production"
+              "buildTarget": "demo:build:production"
             },
             "development": {
-              "browserTarget": "demo:build:development"
+              "buildTarget": "demo:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -98,7 +100,7 @@
         "extract-i18n": {
           "builder": "@angular-builders/custom-webpack:extract-i18n",
           "options": {
-            "browserTarget": "demo:build"
+            "buildTarget": "demo:build"
           }
         },
         "test": {
@@ -242,6 +244,5 @@
         }
       }
     }
-  },
-  "defaultProject": "demo"
+  }
 }

@@ -16,6 +16,7 @@ import { map } from 'rxjs/operators';
 import { ThemesService } from './themes.service';
 
 @Component({
+  standalone: false,
   selector: 'app-root',
   templateUrl: './app.component.html',
   styleUrls: ['./app.component.scss']

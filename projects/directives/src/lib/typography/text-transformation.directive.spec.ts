@@ -14,6 +14,7 @@ import { By } from '@angular/platform-browser';
 describe('TextTransformation Directives', () => {
   describe('BulmaIsCapitalizedDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-capitalized id="test1"></div>
         <div [bu-is-capitalized]="true" id="test2"></div>
@@ -71,6 +72,7 @@ describe('TextTransformation Directives', () => {
 
   describe('BulmaIsLowercaseDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-lowercase id="test1"></div>
         <div [bu-is-lowercase]="true" id="test2"></div>
@@ -128,6 +130,7 @@ describe('TextTransformation Directives', () => {
 
   describe('BulmaIsUppercaseDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-uppercase id="test1"></div>
         <div [bu-is-uppercase]="true" id="test2"></div>
@@ -185,6 +188,7 @@ describe('TextTransformation Directives', () => {
 
   describe('BulmaIsItalicDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-italic id="test1"></div>
         <div [bu-is-italic]="true" id="test2"></div>
@@ -242,6 +246,7 @@ describe('TextTransformation Directives', () => {
 
   describe('BulmaIsUnderlinedDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-underlined id="test1"></div>
         <div [bu-is-underlined]="true" id="test2"></div>

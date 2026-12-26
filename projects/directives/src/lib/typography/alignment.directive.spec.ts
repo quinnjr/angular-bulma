@@ -13,6 +13,7 @@ import { By } from '@angular/platform-browser';
 describe('Alignment Directives', () => {
   describe('BulmaHasTextCenteredDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-centered id="test1"></div>
         <div [bu-has-text-centered]="true" id="test2"></div>
@@ -70,6 +71,7 @@ describe('Alignment Directives', () => {
 
   describe('BulmaHasTextJustifiedDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-justified id="test1"></div>
         <div [bu-has-text-justified]="true" id="test2"></div>
@@ -127,6 +129,7 @@ describe('Alignment Directives', () => {
 
   describe('BulmaHasTextLeftDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-left id="test1"></div>
         <div [bu-has-text-left]="true" id="test2"></div>
@@ -184,6 +187,7 @@ describe('Alignment Directives', () => {
 
   describe('BulmaHasTextRightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-has-text-right id="test1"></div>
         <div [bu-has-text-right]="true" id="test2"></div>

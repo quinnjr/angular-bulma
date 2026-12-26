@@ -9,6 +9,7 @@ import {
 } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'bu-card-modal',
   /* eslint-disable prettier/prettier */
   template: `

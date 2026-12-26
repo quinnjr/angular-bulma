@@ -8,6 +8,7 @@ import { By } from '@angular/platform-browser';
 describe('Special Directives', () => {
   describe('BulmaIsActiveDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-active id="test1"></div>
         <div [bu-is-active]="true" id="test2"></div>

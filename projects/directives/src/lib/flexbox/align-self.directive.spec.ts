@@ -15,6 +15,7 @@ import { By } from '@angular/platform-browser';
 describe('AlignSelf Directives', () => {
   describe('BulmaIsAlignSelfAutoDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-self-auto id="test1"></div>
         <div [bu-is-align-self-auto]="true" id="test2"></div>
@@ -72,6 +73,7 @@ describe('AlignSelf Directives', () => {
 
   describe('BulmaIsAlignSelfFlexStartDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-self-flex-start id="test1"></div>
         <div [bu-is-align-self-flex-start]="true" id="test2"></div>
@@ -129,6 +131,7 @@ describe('AlignSelf Directives', () => {
 
   describe('BulmaIsAlignSelfFlexEndDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-self-flex-end id="test1"></div>
         <div [bu-is-align-self-flex-end]="true" id="test2"></div>
@@ -186,6 +189,7 @@ describe('AlignSelf Directives', () => {
 
   describe('BulmaIsAlignSelfCenterDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-self-center id="test1"></div>
         <div [bu-is-align-self-center]="true" id="test2"></div>
@@ -243,6 +247,7 @@ describe('AlignSelf Directives', () => {
 
   describe('BulmaIsAlignSelfBaselineDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-self-baseline id="test1"></div>
         <div [bu-is-align-self-baseline]="true" id="test2"></div>
@@ -300,6 +305,7 @@ describe('AlignSelf Directives', () => {
 
   describe('BulmaIsAlignSelfStretchDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-align-self-stretch id="test1"></div>
         <div [bu-is-align-self-stretch]="true" id="test2"></div>

@@ -8,6 +8,7 @@ import {
 import hljs from 'highlight.js';
 
 @Component({
+  standalone: false,
   selector: 'app-code-snippet',
   template: `<p class="snippet-title">{{ title }}</p>
     <ng-content></ng-content>`,

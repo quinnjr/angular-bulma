@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-white]'
 })
 export class BulmaHasTextWhiteDirective implements OnChanges, OnInit {
@@ -43,6 +44,7 @@ export class BulmaHasTextWhiteDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-black]'
 })
 export class BulmaHasTextBlackDirective implements OnChanges, OnInit {
@@ -84,6 +86,7 @@ export class BulmaHasTextBlackDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-light]'
 })
 export class BulmaHasTextLightDirective implements OnChanges, OnInit {
@@ -125,6 +128,7 @@ export class BulmaHasTextLightDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-dark]'
 })
 export class BulmaHasTextDarkDirective implements OnChanges, OnInit {
@@ -166,6 +170,7 @@ export class BulmaHasTextDarkDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-primary]'
 })
 export class BulmaHasTextPrimaryDirective implements OnChanges, OnInit {
@@ -209,6 +214,7 @@ export class BulmaHasTextPrimaryDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-link]'
 })
 export class BulmaHasTextLinkDirective implements OnChanges, OnInit {
@@ -250,6 +256,7 @@ export class BulmaHasTextLinkDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-info]'
 })
 export class BulmaHasTextInfoDirective implements OnChanges, OnInit {
@@ -291,6 +298,7 @@ export class BulmaHasTextInfoDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-success]'
 })
 export class BulmaHasTextSuccessDirective implements OnChanges, OnInit {
@@ -334,6 +342,7 @@ export class BulmaHasTextSuccessDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-warning]'
 })
 export class BulmaHasTextWarningDirective implements OnChanges, OnInit {
@@ -377,6 +386,7 @@ export class BulmaHasTextWarningDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-danger]'
 })
 export class BulmaHasTextDangerDirective implements OnChanges, OnInit {
@@ -420,6 +430,7 @@ export class BulmaHasTextDangerDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-black-bis]'
 })
 export class BulmaHasTextBlackBisDirective implements OnChanges, OnInit {
@@ -463,6 +474,7 @@ export class BulmaHasTextBlackBisDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-black-ter]'
 })
 export class BulmaHasTextBlackTerDirective implements OnChanges, OnInit {
@@ -506,6 +518,7 @@ export class BulmaHasTextBlackTerDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-grey-darker]'
 })
 export class BulmaHasTextGreyDarkerDirective implements OnChanges, OnInit {
@@ -549,6 +562,7 @@ export class BulmaHasTextGreyDarkerDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-grey-dark]'
 })
 export class BulmaHasTextGreyDarkDirective implements OnChanges, OnInit {
@@ -592,6 +606,7 @@ export class BulmaHasTextGreyDarkDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-grey]'
 })
 export class BulmaHasTextGreyDirective implements OnChanges, OnInit {
@@ -633,6 +648,7 @@ export class BulmaHasTextGreyDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-grey-light]'
 })
 export class BulmaHasTextGreyLightDirective implements OnChanges, OnInit {
@@ -676,6 +692,7 @@ export class BulmaHasTextGreyLightDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-grey-lighter]'
 })
 export class BulmaHasTextGreyLighterDirective implements OnChanges, OnInit {
@@ -719,6 +736,7 @@ export class BulmaHasTextGreyLighterDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-white-ter]'
 })
 export class BulmaHasTextWhiteTerDirective implements OnChanges, OnInit {
@@ -762,6 +780,7 @@ export class BulmaHasTextWhiteTerDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-white-bis]'
 })
 export class BulmaHasTextWhiteBisDirective implements OnChanges, OnInit {
@@ -805,6 +824,7 @@ export class BulmaHasTextWhiteBisDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-primary-light]'
 })
 export class BulmaHasTextPrimaryLightDirective implements OnChanges, OnInit {
@@ -848,6 +868,7 @@ export class BulmaHasTextPrimaryLightDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-link-light]'
 })
 export class BulmaHasTextLinkLightDirective implements OnChanges, OnInit {
@@ -891,6 +912,7 @@ export class BulmaHasTextLinkLightDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-info-light]'
 })
 export class BulmaHasTextInfoLightDirective implements OnChanges, OnInit {
@@ -934,6 +956,7 @@ export class BulmaHasTextInfoLightDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-success-light]'
 })
 export class BulmaHasTextSuccessLightDirective implements OnChanges, OnInit {
@@ -977,6 +1000,7 @@ export class BulmaHasTextSuccessLightDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-warning-light]'
 })
 export class BulmaHasTextWarningLightDirective implements OnChanges, OnInit {
@@ -1020,6 +1044,7 @@ export class BulmaHasTextWarningLightDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-danger-light]'
 })
 export class BulmaHasTextDangerLightDirective implements OnChanges, OnInit {
@@ -1063,6 +1088,7 @@ export class BulmaHasTextDangerLightDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-primary-dark]'
 })
 export class BulmaHasTextPrimaryDarkDirective implements OnChanges, OnInit {
@@ -1106,6 +1132,7 @@ export class BulmaHasTextPrimaryDarkDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-link-dark]'
 })
 export class BulmaHasTextLinkDarkDirective implements OnChanges, OnInit {
@@ -1149,6 +1176,7 @@ export class BulmaHasTextLinkDarkDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-info-dark]'
 })
 export class BulmaHasTextInfoDarkDirective implements OnChanges, OnInit {
@@ -1192,6 +1220,7 @@ export class BulmaHasTextInfoDarkDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-success-dark]'
 })
 export class BulmaHasTextSuccessDarkDirective implements OnChanges, OnInit {
@@ -1235,6 +1264,7 @@ export class BulmaHasTextSuccessDarkDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-warning-dark]'
 })
 export class BulmaHasTextWarningDarkDirective implements OnChanges, OnInit {
@@ -1278,6 +1308,7 @@ export class BulmaHasTextWarningDarkDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-has-text-danger-dark]'
 })
 export class BulmaHasTextDangerDarkDirective implements OnChanges, OnInit {

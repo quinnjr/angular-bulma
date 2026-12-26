@@ -29,3 +29,4 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm run ng run directives:test --ci
+      - run: pnpm run ng run directives:build:production

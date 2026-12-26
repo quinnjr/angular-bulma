@@ -9,6 +9,7 @@ import {
 } from '@angular/core';
 
 @Directive({
+  standalone: false,
   /* eslint-disable-next-line @angular-eslint/directive-selector */
   selector: '[class]'
 })
@@ -17,6 +18,7 @@ export class ClassDirective {
 }
 
 @Component({
+  standalone: false,
   selector: 'bu-message',
   template: `
     <article

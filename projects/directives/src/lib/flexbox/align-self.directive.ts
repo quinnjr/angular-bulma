@@ -2,6 +2,7 @@ import { Directive, ElementRef, Input, OnChanges, OnInit } from '@angular/core';
 import isBoolean from 'lodash.isboolean';
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-self-auto]'
 })
 export class BulmaIsAlignSelfAutoDirective implements OnChanges, OnInit {
@@ -45,6 +46,7 @@ export class BulmaIsAlignSelfAutoDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-self-flex-start]'
 })
 export class BulmaIsAlignSelfFlexStartDirective implements OnChanges, OnInit {
@@ -92,6 +94,7 @@ export class BulmaIsAlignSelfFlexStartDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-self-flex-end]'
 })
 export class BulmaIsAlignSelfFlexEndDirective implements OnChanges, OnInit {
@@ -135,6 +138,7 @@ export class BulmaIsAlignSelfFlexEndDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-self-center]'
 })
 export class BulmaIsAlignSelfCenterDirective implements OnChanges, OnInit {
@@ -178,6 +182,7 @@ export class BulmaIsAlignSelfCenterDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-self-baseline]'
 })
 export class BulmaIsAlignSelfBaselineDirective implements OnChanges, OnInit {
@@ -221,6 +226,7 @@ export class BulmaIsAlignSelfBaselineDirective implements OnChanges, OnInit {
 }
 
 @Directive({
+  standalone: false,
   selector: '[bu-is-align-self-stretch]'
 })
 export class BulmaIsAlignSelfStretchDirective implements OnChanges, OnInit {

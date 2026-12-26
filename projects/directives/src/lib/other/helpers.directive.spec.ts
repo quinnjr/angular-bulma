@@ -19,6 +19,7 @@ import { By } from '@angular/platform-browser';
 describe('Helpers Directives', () => {
   describe('BulmaIsClearfixDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-clearfix id="test1"></div>
         <div [bu-is-clearfix]="true" id="test2"></div>
@@ -76,6 +77,7 @@ describe('Helpers Directives', () => {
 
   describe('BulmaIsPulledLeftDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-pulled-left id="test1"></div>
         <div [bu-is-pulled-left]="true" id="test2"></div>
@@ -133,6 +135,7 @@ describe('Helpers Directives', () => {
 
   describe('BulmaIsPulledRightDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-pulled-right id="test1"></div>
         <div [bu-is-pulled-right]="true" id="test2"></div>
@@ -190,6 +193,7 @@ describe('Helpers Directives', () => {
 
   describe('BulmaIsOverlayDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-overlay id="test1"></div>
         <div [bu-is-overlay]="true" id="test2"></div>
@@ -247,6 +251,7 @@ describe('Helpers Directives', () => {
 
   describe('BulmaIsClippedDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-clipped id="test1"></div>
         <div [bu-is-clipped]="true" id="test2"></div>
@@ -304,6 +309,7 @@ describe('Helpers Directives', () => {
 
   describe('BulmaIsRadiuslessDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-radiusless id="test1"></div>
         <div [bu-is-radiusless]="true" id="test2"></div>
@@ -361,6 +367,7 @@ describe('Helpers Directives', () => {
 
   describe('BulmaIsShadowlessDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-shadowless id="test1"></div>
         <div [bu-is-shadowless]="true" id="test2"></div>
@@ -418,6 +425,7 @@ describe('Helpers Directives', () => {
 
   describe('BulmaIsUnselectableDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-unselectable id="test1"></div>
         <div [bu-is-unselectable]="true" id="test2"></div>
@@ -475,6 +483,7 @@ describe('Helpers Directives', () => {
 
   describe('BulmaIsClickableDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-clickable id="test1"></div>
         <div [bu-is-clickable]="true" id="test2"></div>
@@ -532,6 +541,7 @@ describe('Helpers Directives', () => {
 
   describe('BulmaIsRelativeDirective', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-relative id="test1"></div>
         <div [bu-is-relative]="true" id="test2"></div>

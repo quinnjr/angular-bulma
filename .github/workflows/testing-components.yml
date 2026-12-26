@@ -29,3 +29,10 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm run ng run components:test --ci
+      - run: pnpm run ng run components:build:production
+      - run: pnpm run ng run demo:build:production --base-href ./
+        if: always()
+      - run: pnpm run ng run components:lint
+        if: always()
+      - run: pnpm run ng run directives:lint
+        if: always()

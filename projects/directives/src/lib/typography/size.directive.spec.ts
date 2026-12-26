@@ -16,6 +16,7 @@ import { By } from '@angular/platform-browser';
 describe('Size Directives', () => {
   describe('BulmaIsSize1Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-1 id="test1"></div>
         <div [bu-is-size-1]="true" id="test2"></div>
@@ -73,6 +74,7 @@ describe('Size Directives', () => {
 
   describe('BulmaIsSize2Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-2 id="test1"></div>
         <div [bu-is-size-2]="true" id="test2"></div>
@@ -130,6 +132,7 @@ describe('Size Directives', () => {
 
   describe('BulmaIsSize3Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-3 id="test1"></div>
         <div [bu-is-size-3]="true" id="test2"></div>
@@ -187,6 +190,7 @@ describe('Size Directives', () => {
 
   describe('BulmaIsSize4Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-4 id="test1"></div>
         <div [bu-is-size-4]="true" id="test2"></div>
@@ -244,6 +248,7 @@ describe('Size Directives', () => {
 
   describe('BulmaIsSize5Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-5 id="test1"></div>
         <div [bu-is-size-5]="true" id="test2"></div>
@@ -301,6 +306,7 @@ describe('Size Directives', () => {
 
   describe('BulmaIsSize6Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-6 id="test1"></div>
         <div [bu-is-size-6]="true" id="test2"></div>
@@ -358,6 +364,7 @@ describe('Size Directives', () => {
 
   describe('BulmaIsSize7Directive', () => {
     @Component({
+      standalone: false,
       template: `
         <div bu-is-size-7 id="test1"></div>
         <div [bu-is-size-7]="true" id="test2"></div>
