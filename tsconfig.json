@@ -40,7 +40,6 @@
     ],
     "types": [
       "jest",
-      "cypress",
       "node"
     ]
   },
