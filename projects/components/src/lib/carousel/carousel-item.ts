@@ -1,14 +1,14 @@
-import cuid from 'cuid';
+let nextId = 0;
 
 export class BulmaCarouselItem {
   /**
    * ID of the CarouselItem.
-   * Default to a `cuid` if no ID is given.
+   * Defaults to an ID that is unique within the page.
    *
    * @type {string}
    * @memberof CarouselItem
    */
-  public id: string = cuid();
+  public id = `bu-carousel-item-${nextId++}`;
 
   /**
    * Image source value of the CarouselItem/
@@ -16,7 +16,7 @@ export class BulmaCarouselItem {
    * @type {string}
    * @memberof CarouselItem
    */
-  public src: string;
+  public src = '';
 
   /**
    * Optional caption to include with the CarouselItem.

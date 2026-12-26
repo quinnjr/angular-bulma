@@ -1,15 +1,18 @@
 /* eslint-disable no-underscore-dangle */
 
 import {
+  AfterContentInit,
+  AfterViewInit,
   ChangeDetectionStrategy,
   Component,
+  ContentChildren,
+  Directive,
   ElementRef,
   Input,
-  OnInit,
   QueryList,
   Renderer2,
+  TemplateRef,
   ViewChild,
-  ViewChildren,
   ViewEncapsulation,
   HostBinding
 } from '@angular/core';
@@ -19,7 +22,16 @@ import merge from 'lodash.mergewith';
 import { BulmaCarouselOptions } from './carousel-options';
 import { BULMA_CAROUSEL_DEFAULT_OPTIONS } from './default-options';
 import { BulmaCarouselItem } from './carousel-item';
-import { values } from 'cypress/types/lodash';
+
+/**
+ * Marks an `<ng-template>` inside `<bu-carousel>` as one slide.
+ */
+@Directive({ selector: 'ng-template[buCarouselSlide]' })
+export class BulmaCarouselSlideDirective {
+  @Input() public id = new BulmaCarouselItem().id;
+
+  constructor(public readonly templateRef: TemplateRef<unknown>) {}
+}
 
 @Component({
   selector: 'bu-carousel',
@@ -55,6 +67,7 @@ import { values } from 'cypress/types/lodash';
       <div
         *ngFor="let slide of slides; index as idx; count as c"
         class="carousel-item"
+        [class.active]="slide.id === activeId"
         [id]="slide.id"
         role="tabpanel"
       >
@@ -68,7 +81,11 @@ import { values } from 'cypress/types/lodash';
       (click)="arrowLeft()"
       *ngIf="showNavigationArrows"
     >
-      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span
+        #sliderNavigationPrevious
+        class="carousel-control-prev-icon"
+        aria-hidden="true"
+      ></span>
     </button>
     <button
       class="carousel-control-next"
@@ -76,16 +93,20 @@ import { values } from 'cypress/types/lodash';
       (click)="arrowRight()"
       *ngIf="showNavigationArrows"
     >
-      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span
+        #sliderNavigationNext
+        class="carousel-control-next-icon"
+        aria-hidden="true"
+      ></span>
     </button>
   `,
   styleUrls: ['./carousel.component.scss']
 })
-export class BulmaCarouselComponent implements OnInit {
+export class BulmaCarouselComponent implements AfterContentInit, AfterViewInit {
   @HostBinding('class')
   public class = 'carousel slide';
 
-  @HostBinding('[style.display')
+  @HostBinding('style.display')
   public styleDisplay = 'block';
 
   @HostBinding('tabIndex')
@@ -108,13 +129,15 @@ export class BulmaCarouselComponent implements OnInit {
   public pause = false;
 
   @ViewChild('sliderNavigationPrevious')
-  public sliderNavigationPrevious!: ElementRef;
+  public sliderNavigationPrevious?: ElementRef<HTMLElement>;
 
   @ViewChild('sliderNavigationNext')
-  public sliderNavigationNext!: ElementRef;
+  public sliderNavigationNext?: ElementRef<HTMLElement>;
 
-  @ViewChildren(BulmaCarouselItem)
-  public images?: QueryList<BulmaCarouselItem>;
+  @ContentChildren(BulmaCarouselSlideDirective)
+  public slides!: QueryList<BulmaCarouselSlideDirective>;
+
+  public activeId?: string;
 
   public get options() {
     return this._options.value;
@@ -122,31 +145,67 @@ export class BulmaCarouselComponent implements OnInit {
 
   @Input()
   public set options(val: BulmaCarouselOptions) {
-    const options = this._options.value;
-    this._options.next(merge(options, val));
+    // Merge into a new object, so the shared defaults stay as they are.
+    this._options.next(merge({}, this._options.value, val));
   }
 
   private _options: BehaviorSubject<BulmaCarouselOptions> = new BehaviorSubject(
     BULMA_CAROUSEL_DEFAULT_OPTIONS
   );
 
-  constructor(private readonly renderer: Renderer2) {}
+  constructor(
+    private readonly renderer: Renderer2,
+    private readonly elementRef: ElementRef<HTMLElement>
+  ) {}
 
-  public ngOnInit() {
-    const prevButton = document.createElement('template');
-    prevButton.innerHTML = this.options.icons.previous;
-    this.renderer.setProperty(
-      this.sliderNavigationPrevious.nativeElement,
-      'innerHTML',
-      prevButton
-    );
+  public ngAfterContentInit() {
+    const slides = this.slides.toArray();
+    const initial = slides[this.options.initialSlide ?? 0] ?? slides[0];
+    this.activeId = initial?.id;
+  }
 
-    const nextButton = document.createElement('template');
-    nextButton.innerHTML = this.options.icons.next;
-    this.renderer.setProperty(
-      this.sliderNavigationNext.nativeElement,
-      'innerHTML',
-      nextButton
-    );
+  public ngAfterViewInit() {
+    this.renderIcon(this.sliderNavigationPrevious, this.options.icons.previous);
+    this.renderIcon(this.sliderNavigationNext, this.options.icons.next);
+  }
+
+  /** Moves the focus to the carousel, so the keyboard controls apply to it. */
+  public focus() {
+    this.elementRef.nativeElement.focus();
+  }
+
+  /** Shows the slide with the given ID; an unknown ID changes nothing. */
+  public select(id: string) {
+    if (this.slides.some((slide) => slide.id === id)) {
+      this.activeId = id;
+    }
+  }
+
+  /** Shows the previous slide. */
+  public arrowLeft() {
+    this.move(-1);
+  }
+
+  /** Shows the next slide. */
+  public arrowRight() {
+    this.move(1);
+  }
+
+  private move(step: 1 | -1) {
+    const slides = this.slides.toArray();
+    const target =
+      slides.findIndex((slide) => slide.id === this.activeId) + step;
+    const next = this.wrap
+      ? slides[(target + slides.length) % slides.length]
+      : slides[target];
+    if (next) {
+      this.activeId = next.id;
+    }
+  }
+
+  private renderIcon(host: ElementRef<HTMLElement> | undefined, icon: string) {
+    if (host) {
+      this.renderer.setProperty(host.nativeElement, 'innerHTML', icon);
+    }
   }
 }
